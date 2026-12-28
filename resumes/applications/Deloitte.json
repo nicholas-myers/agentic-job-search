@@ -1,0 +1,32 @@
+{
+  "slug": "Deloitte",
+  "company": "Deloitte",
+  "role": "Cyber Full-Stack Technical Software Engineer",
+  "tagline": "Full-Stack Software Engineer · React, TypeScript, Node.js, .NET · Camas, WA",
+  "summary": "Full-stack software engineer who delivers production web applications, APIs, and data integrations across frontend and backend stacks. Five years owning features end-to-end at Resource Data—React, Angular, Node.js, and .NET—plus AI-assisted development with Cursor and GitHub Copilot. Strong collaborator who translates requirements into testable systems and mentors developers while shipping in Agile environments.",
+  "skills": [
+    "Languages & Frameworks: TypeScript, JavaScript, Python, Java (Spring Boot), C#, HTML/CSS, React, Angular, Node.js, .NET (6, 8, 10) / .NET Core (MVC), jQuery, Bootstrap, SASS/LESS, Vite",
+    "Additional Experience: Redux, Next-adjacent component work via Storybook; AI-assisted and agentic development (Cursor, GitHub Copilot)",
+    "Data & APIs: REST APIs, GraphQL, SQL Server, Postgres, MySQL, JSON, Postman, Boomi, ETL, data modeling & migrations, Node Express",
+    "Tools & Practices: Git/GitHub, Agile/Scrum, Docker, Google Cloud Platform (GCP), Visual Studio | VS Code, Cursor, Storybook, Firebase, dotCMS, Esri Maps JS, Figma, Jest"
+  ],
+  "rdiBullets": [
+    "Developed full-stack features for public-sector platforms, improving form workflows, data visibility, and map-based user experiences",
+    "Built Angular front-end and .NET backend components for Alaska Housing Finance Corporation planning applications",
+    "Improved reliability of e-commerce integrations by enhancing GraphQL and .NET APIs with structured Postman testing",
+    "Led student information system migrations, including PowerSchool transitions and Edgenuity integrations using Node.js/TypeScript and .NET",
+    "Modernized reporting and upgraded application dependencies for the Washington Department of Natural Resources burn permit portal (React, Redux, .NET)",
+    "Used Figma on one client project",
+    "Wrote unit tests for React with Jest and Vite"
+  ],
+  "cover": {
+    "locationLine": "Camas, WA",
+    "toLine": "Hiring Team @ Deloitte — Portland, OR",
+    "paragraphs": [
+      "I'm excited for the opportunity to work at Deloitte and contribute to Cyber Engineering. I live in Camas, so Portland metro is already home. I'd be building full-stack software across React and Angular, Node.js and .NET, REST and GraphQL APIs, and relational data.",
+      "At Resource Data I spent five years owning features from requirements through production. I built Angular and .NET components for Alaska Housing, modernized the Washington DNR burn-permit portal, and led Node.js/TypeScript and .NET migrations for student information systems. I used Figma on one project there, and I've written a lot of React unit tests with Jest and Vite. Critable is a personal passion project I started an LLC from. It has no current income. I'm building it with Next.js and Supabase. I use Cursor, GitHub Copilot, and coding agents every day, and I still read the diff before it ships. I haven't treated cyber as a named specialty on my resume; I'd learn the team's security workflow.",
+      "I'm authorized to work in the United States without sponsorship, and Portland metro is already home.",
+      "Thank you for reading. I'm excited to contribute to Deloitte and help with Cyber Engineering's buildout."
+    ]
+  }
+}

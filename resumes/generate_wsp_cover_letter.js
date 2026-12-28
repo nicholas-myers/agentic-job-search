@@ -64,29 +64,23 @@ function buildCoverLetter() {
         },
         children: [
           center("Nick Myers", { bold: true, size: 32 }),
-          center("Portland, OR · Open to Vancouver, WA / hybrid", { size: 22 }),
+          center("Camas, WA · Open to Vancouver, WA / hybrid", { size: 22 }),
           center("https://www.linkedin.com/in/nmyersdev/", {
             size: 20,
           }),
           body(today, { after: 200 }),
-          body("Hiring Team", { bold: true }),
-          body("WSP — Senior Application Developer", { after: 200 }),
+          body("Hiring Team @ WSP — Vancouver, WA", { bold: true, after: 200 }),
           body(
-            "WSP’s work shaping infrastructure and communities is the kind of impact I want my software to support. " +
-              "I am applying for the Senior Application Developer role in Software Solutions because it combines full-stack delivery on the Microsoft stack with polished, responsive UIs, Agile collaboration with project teams, and applications that help clients run complex programs—from reporting and workflows to map-driven tools."
+            "I'm excited for the opportunity to work at WSP and contribute to Software Solutions. I live in Camas, WA, a short commute from Vancouver. I'd be building full-stack Microsoft-stack apps, responsive UIs, and reporting, workflow, and map-driven tools clients can run a program on."
           ),
           body(
-            "At Resource Data I delivered production software for public-sector and commercial clients using React, TypeScript, Angular, and .NET / .NET Core (MVC), with SQL Server-backed data throughout. " +
-              "For Washington DNR I improved burn-permit forms, data views, and Esri map workflows; for WSAC Career Launch and related programs I shipped full-stack features where clarity and reliability mattered to non-technical users. " +
-              "I built Angular and .NET components for Alaska Housing Finance Corporation planning applications, configurable ordering and document flows for manufacturing clients (React, TypeScript, Storybook), and strengthened GraphQL and .NET APIs with structured Postman testing. " +
-              "I have mentored developers, partnered with stakeholders to translate shifting priorities into workable backlogs, and worked in Git-based delivery with disciplined pull requests—habits that match your emphasis on Agile teamwork and maintainable custom applications."
+            "At Resource Data I spent five years delivering production software for public-sector and commercial clients. I used React, TypeScript, Angular, and .NET with SQL Server, improved Washington DNR burn-permit forms and Esri map workflows, and built Angular and .NET planning apps for Alaska Housing. I used Figma on one project there, and I've written a lot of React unit tests with Jest and Vite. Critable is a personal passion project I started an LLC from. It has no current income. I'm building it with Next.js and Supabase. I use Cursor, GitHub Copilot, and coding agents every day, and I still read the diff before it ships. I haven't shipped Blazor, SharePoint, or Power BI in production; I'd learn them."
           ),
           body(
-            "I am based in the Portland metro (PST), a short commute from Vancouver, and I am authorized to work in the United States without sponsorship. " +
-              "I would welcome the chance to grow further with Blazor, SharePoint, and Power BI–style reporting on a team that values strong UI/UX and data interpretation for project controls and technology solutions."
+            "I'm authorized to work in the United States without sponsorship, and I live in Camas, WA, a short commute from Vancouver."
           ),
           body(
-            "Thank you for your time and consideration. I am happy to discuss any project above in more detail or walk through code samples."
+            "Thank you for reading. I'm excited to contribute to WSP and help Software Solutions build tools clients can actually run a program on."
           ),
           body("Sincerely,", { before: 160 }),
           body("Nick Myers", { bold: true }),

@@ -1,0 +1,32 @@
+{
+  "slug": "CrisisTextLine",
+  "company": "Crisis Text Line",
+  "role": "Full Stack Engineer",
+  "tagline": "Full Stack Engineer · Node.js, React, APIs, SQL · Remote",
+  "summary": "Full-stack engineer who owns features from design through production support—APIs, relational data, and React UIs that have to stay reliable. Five years at Resource Data delivering Node.js/TypeScript and .NET services, REST and GraphQL APIs, SQL-backed models, and React/Redux interfaces, including production debugging. Calm collaborator who can explain trade-offs and cares about systems people depend on in high-stakes moments.",
+  "skills": [
+    "Languages & Frameworks: TypeScript, JavaScript, Node.js, React, Redux, HTML/CSS, C#, .NET / .NET Core (MVC), Python, Java (Spring Boot), Vite",
+    "Data & APIs: REST APIs, GraphQL, SQL Server, Postgres, MySQL, JSON, Postman, data modeling & migrations, Node Express",
+    "Cloud & delivery: Google Cloud Platform (GCP), Docker, Firebase, Git/GitHub, Agile/Scrum, Visual Studio | VS Code, Cursor, Figma, Jest",
+    "Additional Experience: Angular, Storybook, Boomi, ETL; AI-assisted development (GitHub Copilot, Cursor)"
+  ],
+  "rdiBullets": [
+    "Developed full-stack features for public-sector platforms, improving form workflows, data visibility, and map-based user experiences",
+    "Improved reliability of e-commerce integrations by enhancing GraphQL and .NET APIs with structured Postman testing",
+    "Led student information system migrations, including PowerSchool transitions and Edgenuity integrations using Node.js/TypeScript and .NET",
+    "Modernized reporting and upgraded application dependencies for the Washington Department of Natural Resources burn permit portal (React, Redux, .NET)",
+    "Built Angular front-end and .NET backend components for Alaska Housing Finance Corporation planning applications",
+    "Used Figma on one client project",
+    "Wrote unit tests for React with Jest and Vite"
+  ],
+  "cover": {
+    "locationLine": "Camas, WA · Remote (US)",
+    "toLine": "Hiring Team @ Crisis Text Line — Remote (US)",
+    "paragraphs": [
+      "I'm excited for the opportunity to work at Crisis Text Line and contribute to the Conversational Application Team. I live in Camas, WA, and Washington is an approved hiring state. I'd be building APIs, data models, and production features, with React when the work needs a UI.",
+      "At Resource Data I spent five years designing, building, testing, and supporting production features. I worked across Node.js/TypeScript, .NET, REST and GraphQL APIs, and SQL Server and Postgres-class data. Critable is a personal passion project I started an LLC from. It has no current income. I'm building it with Next.js and Supabase. I use Cursor, GitHub Copilot, and coding agents every day, and I still read the diff before it ships. I haven't shipped PHP/Symfony, Golang, Redis, Terraform, or AWS in production; I'd learn them.",
+      "I'm authorized to work in the United States without sponsorship, and I'm set up for US remote work with reliable internet.",
+      "Thank you for reading. I'm excited to contribute to Crisis Text Line and help keep the Crisis Care Platform stable."
+    ]
+  }
+}

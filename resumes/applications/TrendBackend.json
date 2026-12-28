@@ -1,0 +1,35 @@
+{
+  "slug": "TrendBackend",
+  "company": "Trend Capital Holdings, Inc.",
+  "role": "Software Engineer, Back-end",
+  "resumeFile": "Nick_Myers_Resume_TrendBackend.docx",
+  "coverFile": "Nick_Myers_Cover_Letter_TrendBackend.docx",
+  "tagline": "Full-Stack Software Engineer · TypeScript, Node.js, .NET, SQL, GraphQL · Camas, WA",
+  "summary": "Full-stack software engineer with five years at Resource Data building production APIs, data models, and integrations in TypeScript, Node.js, and .NET. Designed SQL-backed models and migrations in SQL Server, PostgreSQL, and MySQL, and shipped GraphQL and REST services with Postman testing. Also delivered Node.js/TypeScript student-information migrations and Boomi/ETL work. Currently builds a Next.js and Supabase backend at Critable and uses Cursor, GitHub Copilot, and agentic development in daily work.",
+  "skills": [
+    "Back end: TypeScript, Node.js, Node Express, C#, .NET (6, 8, 10) / .NET Core (MVC), Python, Java (Spring Boot)",
+    "Data: PostgreSQL, SQL Server, Supabase, MySQL, data modeling & migrations, Boomi, ETL",
+    "APIs: GraphQL, REST APIs, JSON, Postman",
+    "Front end: React, Next.js, JavaScript, HTML/CSS, Vite",
+    "Practices: Git/GitHub, Cursor, GitHub Copilot, Agentic Development, Docker, Agile/Scrum, Visual Studio | VS Code, Jest"
+  ],
+  "rdiBullets": [
+    "Improved reliability of e-commerce integrations by enhancing GraphQL and .NET APIs with structured Postman testing",
+    "Led student information system migrations, including PowerSchool transitions and Edgenuity integrations using Node.js/TypeScript and .NET",
+    "Built Angular front-end and .NET backend components for Alaska Housing Finance Corporation planning applications",
+    "Modernized reporting and upgraded application dependencies for the Washington Department of Natural Resources burn permit portal (React, Redux, .NET)",
+    "Developed full-stack features for public-sector platforms, improving form workflows, data visibility, and map-based user experiences",
+    "Mentored and onboarded 2 new developers onto the team",
+    "Wrote unit tests for React with Jest and Vite"
+  ],
+  "cover": {
+    "locationLine": "Camas, WA",
+    "toLine": "Hiring Team @ Trend Capital Holdings, Inc. — Vancouver, WA (hybrid)",
+    "paragraphs": [
+      "I'm excited for the opportunity to work at Trend and contribute to the back end. I live in Camas, so Vancouver is close. Three days a week on the waterfront is a commute I'd actually make. I'd be building TypeScript and Node.js services, SQL, and APIs the Next.js apps can trust.",
+      "At Resource Data I spent five years on production systems. I built GraphQL and .NET APIs and tested them in Postman, led Node.js/TypeScript and .NET migrations for student information systems, and worked SQL Server, PostgreSQL, and MySQL models and migrations. Boomi and ETL showed up on a marketing data platform. Critable is a personal passion project I started an LLC from. It has no current income. I'm building it with Next.js and Supabase. I use Cursor, GitHub Copilot, and coding agents every day, and I still read the diff before it ships. I haven't shipped NestJS, the T3 stack, or tRPC; I'd learn the framework and tests the team already runs.",
+      "I'm authorized to work in the United States without sponsorship, and I can be in the Vancouver office three days a week.",
+      "Thank you for reading. I'm excited to contribute to Trend and help keep the APIs and data solid."
+    ]
+  }
+}

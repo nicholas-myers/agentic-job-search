@@ -1,0 +1,36 @@
+{
+  "slug": "FirstTech",
+  "company": "First Tech Federal Credit Union",
+  "role": "Relationship Banker (Vancouver Experience Center)",
+  "resumeStyle": "operations",
+  "includeFreelance": false,
+  "tagline": "Customer Service · Member-Facing Operations · Camas, WA",
+  "summary": "Customer-facing professional who works accurately in a fast environment, listens first, and explains options in plain language. Experience includes high-volume phone support, in-person operations, and years of multi-system computer work. Lives in Camas, WA and is available on-site at the Vancouver Experience Center.",
+  "skills": [
+    "Member service: high-volume phone support (Xerox / Verizon; HP devices and Xbox); in-person service; follow-up and clear written communication",
+    "Operations: Assistant Manager at Burger King — speed of service and improving operations across 4 stores; field service as a cable technician",
+    "Sales-adjacent service: listening, asking questions, and walking people through options without rushing the transaction",
+    "Systems: accurate work across multiple computer applications; aptitude for learning new tools; mentoring and training others"
+  ],
+  "rdiBullets": [
+    "Mentored and onboarded new developers onto the team",
+    "Developed features for public-sector platforms, improving form workflows and data visibility for non-technical staff",
+    "Led student information system migrations, including PowerSchool transitions and Edgenuity integrations",
+    "Designed and delivered configurable ordering and document-generation systems for manufacturing clients",
+    "Improved reliability of e-commerce integrations with structured testing so customer-facing flows stayed accurate"
+  ],
+  "critableBullets": [
+    "Developing a virtual tabletop platform (alpha) with ~20 active test users and ongoing feedback cycles",
+    "Owned product direction and day-to-day decisions end-to-end, iterating from user feedback"
+  ],
+  "cover": {
+    "locationLine": "Camas, WA",
+    "toLine": "Hiring Team @ First Tech Federal Credit Union — Vancouver, WA (on-site)",
+    "paragraphs": [
+      "I'm excited for the opportunity to work at First Tech and contribute at the Vancouver Experience Center. I live in Camas, so Vancouver is close. I can be there full time. I'd be helping members with accurate transactions and consultative conversations.",
+      "I've done high-volume support at Xerox (Verizon) and for HP devices and Xbox, plus Assistant Manager work at Burger King across four stores where speed and accuracy both mattered. Later I spent years in systems work, explaining technical options to people who weren't technical. I haven't worked at a credit union or bank; I'd learn First Tech's products, compliance, and sales training on the timeline you set.",
+      "I'm authorized to work in the United States without sponsorship, and I can be in Vancouver full time.",
+      "Thank you for reading. I'm excited to contribute to First Tech and help Vancouver members complete everyday transactions."
+    ]
+  }
+}

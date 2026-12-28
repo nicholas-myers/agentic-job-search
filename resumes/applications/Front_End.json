@@ -1,0 +1,31 @@
+{
+  "slug": "Front_End",
+  "company": "Hiring Team",
+  "role": "Front-End Web Developer",
+  "tagline": "Front-End Engineer · HTML, CSS, JavaScript, React, TypeScript · Camas, WA",
+  "summary": "Front-end engineer who turns designs into clean, responsive HTML, CSS, and JavaScript, with production React and TypeScript for forms, components, and data-heavy UI. Five years shipping web interfaces at Resource Data and a habit of checking work across devices before it goes out.",
+  "skills": [
+    "Languages & Frameworks: HTML/CSS, JavaScript, TypeScript, React, Redux, SASS/LESS, Bootstrap, Angular, Vite",
+    "UI: responsive layouts, component libraries, Storybook, Figma, forms and validation, accessibility-minded markup",
+    "Collaboration: Git/GitHub, Jest, Agile/Scrum, pairing with design and stakeholders, Visual Studio | VS Code, Cursor"
+  ],
+  "rdiBullets": [
+    "Designed and implemented a reusable component library aligned with client UI/UX requirements",
+    "Designed and delivered configurable ordering and document-generation systems for manufacturing clients (React, TypeScript, Storybook)",
+    "Developed full-stack features for public-sector platforms, improving form workflows, data visibility, and map-based user experiences",
+    "Modernized reporting and upgraded application dependencies for the Washington Department of Natural Resources burn permit portal (React, Redux, .NET)",
+    "Extended enterprise CMS capabilities (dotCMS) to improve content authoring and delivery workflows",
+    "Used Figma on one client project",
+    "Wrote unit tests for React with Jest and Vite"
+  ],
+  "cover": {
+    "locationLine": "Camas, WA",
+    "toLine": "Hiring Team — Camas, WA",
+    "paragraphs": [
+      "I'm excited for the opportunity to work in this front-end role and contribute to pages that actually work. I live in Camas, WA. I'd be turning designs into HTML, CSS, and JavaScript, with React and TypeScript when the UI is more than a static layout.",
+      "At Resource Data I spent five years shipping production React and TypeScript interfaces. I built Storybook-backed components, complex forms, and data views for people who weren't engineers. I used Figma on one project there, and I've written a lot of React unit tests with Jest and Vite. Critable is a personal passion project I started an LLC from. It has no current income. I'm building it with Next.js and Supabase. I use Cursor, GitHub Copilot, and coding agents every day, and I still read the diff before it ships. I'm comfortable picking up a new tool when the team already has a workflow.",
+      "I'm authorized to work in the United States without sponsorship, and I'm based in Camas, WA.",
+      "Thank you for reading. I'm excited to contribute and help ship front-end work that looks right and holds up."
+    ]
+  }
+}

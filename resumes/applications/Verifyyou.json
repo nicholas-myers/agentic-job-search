@@ -1,0 +1,32 @@
+{
+  "slug": "Verifyyou",
+  "company": "VerifyYou",
+  "role": "Software Engineer - Product, Full Stack",
+  "tagline": "Product Full-Stack Engineer · Python, TypeScript, React, Postgres · Remote",
+  "summary": "Full-stack product engineer who owns features from schema through API and React UI, then ships them to people who actually use the product. Five years delivering TypeScript, React, Node.js, and .NET applications with Postgres, SQL Server, GraphQL, and REST at Resource Data, plus a Next.js/Supabase platform at Critable with real test users. Fluent with Cursor, GitHub Copilot, and agentic development while still owning correctness through tests and review.",
+  "skills": [
+    "Languages & Frameworks: Python, TypeScript, JavaScript, React, HTML/CSS, Node.js, Next.js, Redux, C#, .NET / .NET Core (MVC), Vite",
+    "Data & APIs: Postgres, SQL Server, MySQL, GraphQL, REST APIs, JSON, Postman, data modeling & migrations, ETL, Node Express, Supabase",
+    "Cloud & tooling: Google Cloud Platform (GCP), Docker, Firebase, Git/GitHub, Agile/Scrum, Visual Studio | VS Code, Cursor, GitHub Copilot, agentic development, Figma, Jest",
+    "Additional Experience: Angular, Java (Spring Boot), Storybook, Boomi"
+  ],
+  "rdiBullets": [
+    "Developed full-stack features for public-sector platforms, improving form workflows, data visibility, and map-based user experiences",
+    "Improved reliability of e-commerce integrations by enhancing GraphQL and .NET APIs with structured Postman testing",
+    "Led student information system migrations, including PowerSchool transitions and Edgenuity integrations using Node.js/TypeScript and .NET",
+    "Modernized reporting and upgraded application dependencies for the Washington Department of Natural Resources burn permit portal (React, Redux, .NET)",
+    "Designed and implemented a reusable component library aligned with client UI/UX requirements",
+    "Used Figma on one client project",
+    "Wrote unit tests for React with Jest and Vite"
+  ],
+  "cover": {
+    "locationLine": "Camas, WA · Remote (US)",
+    "toLine": "Hiring Team @ VerifyYou — Remote",
+    "paragraphs": [
+      "I'm excited for the opportunity to work at VerifyYou and contribute to the full-stack product. I live in Camas, WA, and remote work is a fit. I'd be shipping React and TypeScript front ends, the schema underneath, and the services that keep a verification flow honest.",
+      "At Resource Data I spent five years building React/TypeScript and Angular UIs against GraphQL, REST, and .NET APIs. I led Node.js/TypeScript and .NET migrations and modernized reporting on the Washington DNR burn-permit portal. I used Figma on one project there, and I've written a lot of React unit tests with Jest and Vite. Critable is a personal passion project I started an LLC from. It has no current income. I'm building it with Next.js and Supabase. I use Cursor, GitHub Copilot, and coding agents every day, and I still read the diff before it ships. I haven't shipped FastAPI, Strawberry, or Cloud Run in production; I'd learn them if that's what the team uses.",
+      "I'm authorized to work in the United States without sponsorship, and I'm set up for remote work.",
+      "Thank you for reading. I'm excited to contribute to VerifyYou and help take a verification flow through a dashboard an operator can trust."
+    ]
+  }
+}

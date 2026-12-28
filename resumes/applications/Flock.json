@@ -1,0 +1,32 @@
+{
+  "slug": "Flock",
+  "company": "Flock",
+  "role": "Senior Software Engineer, Frontend",
+  "tagline": "Senior Frontend Engineer · React, TypeScript, maps · Remote",
+  "summary": "Frontend engineer focused on React and TypeScript applications with dense data UI and map-driven workflows. Five years shipping production web apps at Resource Data—including Esri Maps JS on the Washington DNR burn-permit portal—plus Node.js API collaboration and a reusable component library. Comfortable partnering with design and backend peers on performant, high-stakes interfaces.",
+  "skills": [
+    "Languages & Frameworks: TypeScript, JavaScript, React, Redux, HTML/CSS, Storybook, Node.js, Node Express, Vite",
+    "Maps & data UI: Esri Maps JS, complex forms and tables, GraphQL, REST APIs, JSON, Postman, PostgreSQL, SQL Server, Vite, Figma",
+    "Practices: Git/GitHub, Agile/Scrum, component libraries, code review, mentoring, Cursor, GitHub Copilot, Figma, Jest",
+    "Additional Experience: Angular, .NET APIs, C#, Docker, GCP"
+  ],
+  "rdiBullets": [
+    "Modernized reporting and upgraded application dependencies for the Washington Department of Natural Resources burn permit portal (React, Redux, .NET), including map-based user experiences with Esri Maps JS",
+    "Developed full-stack features for public-sector platforms, improving form workflows, data visibility, and map-based user experiences",
+    "Designed and implemented a reusable component library aligned with client UI/UX requirements",
+    "Designed and delivered configurable ordering and document-generation systems for manufacturing clients (React, TypeScript, Storybook)",
+    "Improved reliability of e-commerce integrations by enhancing GraphQL and .NET APIs with structured Postman testing",
+    "Used Figma on one client project",
+    "Wrote unit tests for React with Jest and Vite"
+  ],
+  "cover": {
+    "locationLine": "Camas, WA · Remote (US)",
+    "toLine": "Hiring Team @ Flock Safety — Remote (US)",
+    "paragraphs": [
+      "I'm excited for the opportunity to work at Flock and contribute to Search. I live in Camas, WA, and this remote US role is a fit. I'd be building React/TypeScript experiences that stay fast under data load, including map-driven workflows.",
+      "At Resource Data I spent five years on React/TypeScript delivery. I modernized the Washington DNR burn-permit portal, including map-based workflows with Esri Maps JS, and I built Storybook-backed component libraries and public-sector forms. I used Figma on one project there, and I've written a lot of React unit tests with Jest and Vite. Critable is a personal passion project I started an LLC from. It has no current income. I'm building it with Next.js and Supabase. I use Cursor, GitHub Copilot, and coding agents every day, and I still read the diff before it ships. I haven't shipped Mapbox or Google Maps in production; my mapping work is Esri.",
+      "I'm authorized to work in the United States without sponsorship, and I'm available for this remote US role.",
+      "Thank you for reading. I'm excited to contribute to Flock and help Search stay usable for investigators."
+    ]
+  }
+}

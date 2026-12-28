@@ -1,0 +1,34 @@
+{
+  "slug": "TrendFrontend",
+  "company": "Trend Capital Holdings, Inc.",
+  "role": "Software Engineer, Front-end",
+  "resumeFile": "Nick_Myers_Resume_TrendFrontend.docx",
+  "coverFile": "Nick_Myers_Cover_Letter_TrendFrontend.docx",
+  "tagline": "Full-Stack Software Engineer · TypeScript, React, Next.js, HTML/CSS · Camas, WA",
+  "summary": "Full-stack software engineer with five years at Resource Data building production web interfaces in TypeScript, React, HTML/CSS, and Angular, plus REST and GraphQL work for forms, reporting, and map-heavy screens. Owns features from requirements through production, including a reusable component library and Storybook-backed UI. Currently builds a Next.js and Supabase product at Critable and uses Cursor, GitHub Copilot, and agentic development in daily work.",
+  "skills": [
+    "Front end: TypeScript, JavaScript, React, Next.js, HTML/CSS, Redux, Angular, jQuery, Bootstrap, SASS/LESS, Vite",
+    "UI: reusable component libraries, Storybook, Figma, responsive layouts, forms, reporting views, maps",
+    "Data & APIs: GraphQL, REST APIs, JSON, Postman, Node.js, SQL Server, Postgres, Supabase, MySQL",
+    "Practices: Git/GitHub, Jest, Cursor, GitHub Copilot, Agentic Development, Agile/Scrum, Visual Studio | VS Code, Docker"
+  ],
+  "rdiBullets": [
+    "Designed and implemented a reusable component library aligned with client UI/UX requirements",
+    "Designed and delivered configurable ordering and document-generation systems for manufacturing clients (React, TypeScript, Storybook)",
+    "Developed full-stack features for public-sector platforms, improving form workflows, data visibility, and map-based user experiences",
+    "Modernized reporting and upgraded application dependencies for the Washington Department of Natural Resources burn permit portal (React, Redux, .NET)",
+    "Improved reliability of e-commerce integrations by enhancing GraphQL and .NET APIs with structured Postman testing",
+    "Used Figma on one client project",
+    "Wrote unit tests for React with Jest and Vite"
+  ],
+  "cover": {
+    "locationLine": "Camas, WA",
+    "toLine": "Hiring Team @ Trend Capital Holdings, Inc. — Vancouver, WA (hybrid)",
+    "paragraphs": [
+      "I'm excited for the opportunity to work at Trend and contribute to the front end. I live in Camas, so Vancouver is close. Three days a week on the waterfront is a commute I'd actually make. I'd be building the screens people use in Trend's apps, in TypeScript, React, and Next.js.",
+      "At Resource Data I spent five years shipping production web apps. I built React and TypeScript ordering tools with Storybook, a reusable component library, public-sector forms and data views, and the Washington DNR burn-permit portal in React and Redux. GraphQL and REST were part of that, and I checked API changes in Postman. I used Figma on one project there, and I've written a lot of React unit tests with Jest and Vite. Right now I'm on Next.js at Critable, with Supabase behind it. I use Cursor, GitHub Copilot, and coding agents every day, and I still read the diff before it ships. I haven't used tRPC. I haven't done Core Web Vitals work; I'd learn how you measure that.",
+      "I'm authorized to work in the United States without sponsorship, and I can be in the Vancouver office three days a week.",
+      "Thank you for reading. I'm excited to contribute to Trend and help build the front end people actually use."
+    ]
+  }
+}

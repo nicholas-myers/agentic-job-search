@@ -1,0 +1,32 @@
+{
+  "slug": "Ahead",
+  "company": "AHEAD",
+  "role": "Software Engineer",
+  "tagline": "Software Engineer · Full-stack · AI-assisted delivery · Remote",
+  "summary": "Full-stack engineer who ships features end-to-end—implementation, testing, debugging, and support—and uses AI tools with review discipline rather than blind trust. Five years delivering production web applications at Resource Data, plus founding Critable and owning a freelance SaaS product from architecture through deployment. Curious, collaborative, and comfortable picking up new languages and frameworks as the problem demands.",
+  "skills": [
+    "Languages & Frameworks: TypeScript, JavaScript, C#, Python, Java (Spring Boot), React, Redux, Angular, Node.js, .NET / .NET Core (MVC), HTML/CSS, Vite",
+    "Practices: Git/GitHub, Agile/Scrum, code review, mentoring, Postman/API testing, Storybook, Cursor, GitHub Copilot, agentic development, Jest",
+    "Data & APIs: REST APIs, GraphQL, SQL Server, Postgres, MySQL, JSON, data modeling & migrations, ETL, Node Express",
+    "Platforms: Docker, Google Cloud Platform (GCP), Firebase, Visual Studio | VS Code, dotCMS"
+  ],
+  "rdiBullets": [
+    "Developed full-stack features for public-sector platforms, improving form workflows, data visibility, and map-based user experiences",
+    "Designed and delivered configurable ordering and document-generation systems for manufacturing clients (React, TypeScript, Storybook)",
+    "Led student information system migrations, including PowerSchool transitions and Edgenuity integrations using Node.js/TypeScript and .NET",
+    "Improved reliability of e-commerce integrations by enhancing GraphQL and .NET APIs with structured Postman testing",
+    "Designed and implemented a reusable component library aligned with client UI/UX requirements",
+    "Modernized reporting and upgraded application dependencies for the Washington Department of Natural Resources burn permit portal (React, Redux, .NET)",
+    "Wrote unit tests for React with Jest and Vite"
+  ],
+  "cover": {
+    "locationLine": "Camas, WA · Remote (US)",
+    "toLine": "Hiring Team @ AHEAD — Remote",
+    "paragraphs": [
+      "I'm excited for the opportunity to work at AHEAD and contribute to Hatch. I live in Camas, WA, and remote work is a fit. I'd be building operational software people run a business on, with real-time visibility over IT assets, orders, and inventory.",
+      "At Resource Data I spent five years across the full development life cycle. I built React/TypeScript and .NET features, Node.js migrations, GraphQL APIs with Postman suites, and production debugging for public-sector and commercial clients. I used Figma on one project there, and I've written a lot of React unit tests with Jest and Vite. Critable is a personal passion project I started an LLC from. It has no current income. I'm building it with Next.js and Supabase. I use Cursor, GitHub Copilot, and coding agents every day, and I still read the diff before it ships. I haven't shipped Elixir or Phoenix in production; I'd learn them.",
+      "I'm authorized to work in the United States without sponsorship, and I'm comfortable working remote.",
+      "Thank you for reading. I'm excited to contribute to AHEAD and help build Hatch and Unity."
+    ]
+  }
+}

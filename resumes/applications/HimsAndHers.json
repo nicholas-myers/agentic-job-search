@@ -1,0 +1,32 @@
+{
+  "slug": "HimsAndHers",
+  "company": "hims & hers",
+  "role": "Software Engineer II, Patient Platform (Backend)",
+  "tagline": "Software Engineer · Backend · Node.js, APIs, PostgreSQL · Remote",
+  "summary": "Backend-leaning software engineer who ships production APIs, data migrations, and service integrations with a strong testing habit. Five years building .NET and Node.js services, REST and GraphQL APIs, and SQL-backed data models (SQL Server, Postgres, MySQL) at Resource Data. Comfortable owning well-scoped backend work, collaborating across the stack, and raising quality through Postman suites and code review.",
+  "skills": [
+    "Languages & Frameworks: Node.js, TypeScript, JavaScript, C#, .NET / .NET Core (MVC), Java (Spring Boot), Python, Node Express",
+    "Data & APIs: PostgreSQL, SQL Server, MySQL, REST APIs, GraphQL, JSON, Postman, data modeling & migrations, ETL, Boomi",
+    "Delivery: Git/GitHub, Agile/Scrum, API testing, Docker, Google Cloud Platform (GCP), Visual Studio | VS Code, Cursor, Jest",
+    "Additional Experience: React, Redux, HTML/CSS, Angular (enough frontend context to collaborate); Firebase real-time data models, Vite"
+  ],
+  "rdiBullets": [
+    "Led student information system migrations, including PowerSchool transitions and Edgenuity integrations using Node.js/TypeScript and .NET",
+    "Improved reliability of e-commerce integrations by enhancing GraphQL and .NET APIs with structured Postman testing",
+    "Developed full-stack features for public-sector platforms, improving form workflows, data visibility, and map-based user experiences",
+    "Built Angular front-end and .NET backend components for Alaska Housing Finance Corporation planning applications",
+    "Extended enterprise CMS capabilities (dotCMS) to improve content authoring and delivery workflows",
+    "Mentored and onboarded new developers onto the team",
+    "Wrote unit tests for React with Jest and Vite"
+  ],
+  "cover": {
+    "locationLine": "Camas, WA · Remote (US)",
+    "toLine": "Hiring Team @ hims & hers — Remote (US)",
+    "paragraphs": [
+      "I'm excited for the opportunity to work at hims & hers and contribute to the Patient Health Data Platform. I live in Camas, WA, and US remote work is a fit. I'd be building production services, PostgreSQL-backed data, APIs, and tests.",
+      "At Resource Data I spent five years on backend-leaning production work. I led student-information-system migrations with Node.js/TypeScript and .NET, strengthened GraphQL/.NET APIs with Postman testing, and contributed to Boomi/ETL pipelines. Critable is a personal passion project I started an LLC from. It has no current income. I'm building it with Next.js and Supabase. I use Cursor, GitHub Copilot, and coding agents every day, and I still read the diff before it ships. I haven't shipped Kubernetes or AWS production hosting; I'd learn them.",
+      "I'm authorized to work in the United States without sponsorship, and I'm set up for US remote work.",
+      "Thank you for reading. I'm excited to contribute to hims & hers and help keep Patient platform services testable as they scale."
+    ]
+  }
+}

@@ -64,30 +64,23 @@ function buildCoverLetter() {
         },
         children: [
           center("Nick Myers", { bold: true, size: 32 }),
-          center("Portland, OR · Remote", { size: 22 }),
+          center("Camas, WA · Remote", { size: 22 }),
           center("https://www.linkedin.com/in/nmyersdev/", {
             size: 20,
           }),
           body(today, { after: 200 }),
-          body("Hiring Team", { bold: true }),
-          body("Trimble — Software Engineer", { after: 200 }),
+          body("Hiring Team @ Trimble — Oregon", { bold: true, after: 200 }),
           body(
-            "Trimble’s mission—connecting the physical and digital worlds to improve how essential work gets done—resonates with the product engineering I want next. " +
-              "I am applying for the Software Engineer role because the posting emphasizes shipping robust features across the stack (relational data and web APIs through to the front-end experience), working in modern JavaScript frameworks alongside object-oriented services, and collaborating with product and QA in mature CI/CD environments. " +
-              "I am based in the Portland metro and would welcome the chance to support Trimble’s Oregon-based teams in person when it helps delivery, while continuing to collaborate effectively in distributed settings."
+            "I'm excited for the opportunity to work at Trimble and contribute across the stack. I live in Camas, WA, and I can show up with Oregon-based teams when it helps. I'd be building relational data, web APIs, and front-end work in modern JavaScript next to object-oriented services."
           ),
           body(
-            "At Resource Data I spent most of my time on user-facing web applications in React and TypeScript—translating requirements into maintainable UI, partnering with stakeholders through delivery, and supporting production when users depended on the system. " +
-              "I routinely worked with .NET / .NET Core services, REST and GraphQL APIs, and SQL-backed data for complex forms, tables, and map-driven workflows (Washington DNR burn permitting; WSAC Career Launch). " +
-              "On IdeaRoom/American Steel I built configurable ordering flows and Storybook-backed components for a manufacturing sales experience—domains where accuracy and traceability matter, not unlike digital construction and operations tooling. " +
-              "Across Bel/Cinch and Epic Charter School I paired front-end work with structured API testing (Postman) and Node.js/TypeScript automation to catch regressions early and keep releases dependable."
+            "At Resource Data I spent five years on user-facing web applications in React and TypeScript. I worked with .NET services, REST and GraphQL APIs, and SQL-backed forms, tables, and map-driven workflows for Washington DNR and WSAC Career Launch. I used Figma on one project there, and I've written a lot of React unit tests with Jest and Vite. Critable is a personal passion project I started an LLC from. It has no current income. I'm building it with Next.js and Supabase. I use Cursor, GitHub Copilot, and coding agents every day, and I still read the diff before it ships."
           ),
           body(
-            "Trimble’s focus on disciplined engineering and practical use of AI-assisted development matches how I already work: I use tools like GitHub Copilot for boilerplate, refactors, and tests, and I am eager to deepen that practice with a team that treats AI as part of how quality and velocity scale together. " +
-              "I communicate clearly in writing, take feedback well in code review, and care about outcomes for non-technical users—habits I built in consulting and earlier customer-facing technical roles."
+            "I'm authorized to work in the United States without sponsorship, and I already work well distributed."
           ),
           body(
-            "Thank you for your time and consideration. I would welcome a conversation about how I can contribute to Trimble’s software products, and I am happy to share more detail on any project above or walk through code samples."
+            "Thank you for reading. I'm excited to contribute to Trimble and help build software products people use to get essential work done."
           ),
           body("Sincerely,", { before: 160 }),
           body("Nick Myers", { bold: true }),

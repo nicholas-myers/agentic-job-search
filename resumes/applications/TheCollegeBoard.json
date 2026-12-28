@@ -1,0 +1,32 @@
+{
+  "slug": "TheCollegeBoard",
+  "company": "The College Board",
+  "role": "Full Stack Engineer",
+  "tagline": "Full Stack Engineer · TypeScript, React, Node.js · Remote",
+  "summary": "Full-stack engineer who delivers component-driven web systems, APIs, and integrations with a focus on testability and reliability at scale. Five years owning features through design, development, and production support at Resource Data—React, TypeScript, Node.js, and .NET—plus mentoring and code review. Mission-aligned with education platforms used by institutions and students; comfortable in Agile/CI-minded teams and experimenting with AI-assisted delivery.",
+  "skills": [
+    "Languages & Frameworks: TypeScript, JavaScript, React, Redux, Node.js, HTML/CSS, C#, .NET / .NET Core (MVC), Python, Java (Spring Boot), Vite",
+    "Data & APIs: REST APIs, GraphQL, SQL Server, Postgres, MySQL, JSON, Postman, data modeling & migrations, Node Express",
+    "Practices: Git/GitHub, Agile/Scrum, Docker, Google Cloud Platform (GCP), Visual Studio | VS Code, Cursor, Storybook, Figma, Jest",
+    "Additional Experience: Angular, Next.js, Firebase, Boomi, ETL; AI-assisted and agentic development (GitHub Copilot, Cursor)"
+  ],
+  "rdiBullets": [
+    "Led student information system migrations, including PowerSchool transitions and Edgenuity integrations using Node.js/TypeScript and .NET",
+    "Developed full-stack features for public-sector platforms, improving form workflows, data visibility, and map-based user experiences",
+    "Modernized reporting and upgraded application dependencies for the Washington Department of Natural Resources burn permit portal (React, Redux, .NET)",
+    "Designed and implemented a reusable component library aligned with client UI/UX requirements",
+    "Improved reliability of e-commerce integrations by enhancing GraphQL and .NET APIs with structured Postman testing",
+    "Used Figma on one client project",
+    "Wrote unit tests for React with Jest and Vite"
+  ],
+  "cover": {
+    "locationLine": "Camas, WA · Remote (US)",
+    "toLine": "Hiring Team @ The College Board — Remote (US)",
+    "paragraphs": [
+      "I'm excited for the opportunity to work at The College Board and contribute to the Core Assessment Platform. I live in Camas, WA, and I can travel to New York or Reston three to five times a year. I'd be building JavaScript/TypeScript, React, and Node.js features that institutions trust at scale.",
+      "At Resource Data I spent five years on education and public-sector software. I led PowerSchool and Edgenuity migrations, shipped React/Redux reporting, and built a reusable component library. I used Figma on one project there, and I've written a lot of React unit tests with Jest and Vite. Critable is a personal passion project I started an LLC from. It has no current income. I'm building it with Next.js and Supabase. I use Cursor, GitHub Copilot, and coding agents every day, and I still read the diff before it ships. I haven't used AWS Serverless as production hosting; I'd learn College Board's serverless patterns.",
+      "I'm authorized to work in the United States without sponsorship, and I'm willing to travel to New York or Reston three to five times a year.",
+      "Thank you for reading. I'm excited to contribute to The College Board and help assessment platform capabilities stay reliable."
+    ]
+  }
+}

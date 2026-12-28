@@ -45,14 +45,14 @@ def build() -> Document:
     section.right_margin = Pt(54)
 
     add_center_line(doc, "Nick Myers", bold=True, size_pt=20)
-    add_center_line(doc, "Full-Stack Software Engineer · Portland, OR · Open to remote / hybrid", size_pt=11)
+    add_center_line(doc, "Full-Stack Software Engineer · Camas, WA · Open to remote / hybrid", size_pt=11)
     add_center_line(doc, "https://www.linkedin.com/in/nmyersdev/", size_pt=10)
 
     doc.add_paragraph(
         "Full-stack engineer with experience shipping web applications, APIs, integrations, and data "
         "migrations for consulting clients across education, public sector, and commercial programs. "
         "Comfortable owning features end-to-end in React/TypeScript and .NET, partnering with stakeholders "
-        "on requirements, and keeping releases testable and maintainable. Previously Senior Programmer/Analyst "
+        "on requirements, and keeping releases testable and maintainable. Previously Software Engineer "
         "at Resource Data; actively seeking software engineering roles."
     )
 
@@ -73,7 +73,7 @@ def build() -> Document:
     r = p.add_run("Resource Data, Inc.")
     r.bold = True
     p.add_run(" — ")
-    p.add_run("Senior Programmer/Analyst & Programmer/Analyst")
+    p.add_run("Software Engineer")
     p2 = doc.add_paragraph()
     p2.add_run("May 2021 – January 2025 · IT consulting / custom software delivery")
     p2.runs[0].italic = True

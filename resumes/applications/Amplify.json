@@ -1,0 +1,32 @@
+{
+  "slug": "Amplify",
+  "company": "Amplify",
+  "role": "Full Stack Software Engineer",
+  "tagline": "Full-Stack Software Engineer · JavaScript, Python, GraphQL, Postgres · Remote",
+  "summary": "Full-stack engineer who ships frontend and backend web systems for education-adjacent platforms—APIs, reporting, and the data models behind them. Five years at Resource Data delivering JavaScript/TypeScript UIs, Node.js and .NET services, REST and GraphQL APIs, and SQL-backed reporting, including PowerSchool and Edgenuity student-information-system migrations. Collaborative with product, design, and domain experts; focused on reliability in real classrooms of users.",
+  "skills": [
+    "Languages & Frameworks: JavaScript, TypeScript, Python, React, Redux, HTML/CSS, Node.js, C#, .NET / .NET Core (MVC), Angular, Vite",
+    "Data & APIs: REST APIs, GraphQL, Postgres, SQL Server, MySQL, JSON, Postman, data modeling & migrations, ETL, Node Express",
+    "Practices: Git/GitHub, Agile/Scrum, Docker, Google Cloud Platform (GCP), Visual Studio | VS Code, Cursor, Storybook, Figma, Jest",
+    "Additional Experience: Java (Spring Boot), Firebase, Boomi, component libraries, automated API testing, Jest"
+  ],
+  "rdiBullets": [
+    "Led student information system migrations, including PowerSchool transitions and Edgenuity integrations using Node.js/TypeScript and .NET",
+    "Modernized reporting and upgraded application dependencies for the Washington Department of Natural Resources burn permit portal (React, Redux, .NET)",
+    "Developed full-stack features for public-sector platforms, improving form workflows, data visibility, and map-based user experiences",
+    "Improved reliability of e-commerce integrations by enhancing GraphQL and .NET APIs with structured Postman testing",
+    "Designed and implemented a reusable component library aligned with client UI/UX requirements",
+    "Used Figma on one client project",
+    "Wrote unit tests for React with Jest and Vite"
+  ],
+  "cover": {
+    "locationLine": "Camas, WA · Remote (US)",
+    "toLine": "Hiring Team @ Amplify — Remote (US)",
+    "paragraphs": [
+      "I'm excited for the opportunity to work at Amplify and contribute to Literacy Assessments. I live in Camas, WA, and fully remote US work is a fit. I'd be building systems teachers and students rely on to see how reading is going, and what to do next.",
+      "At Resource Data I spent five years on education-adjacent production work. I led PowerSchool transitions and Edgenuity integrations in Node.js/TypeScript and .NET, modernized reporting on the Washington DNR burn-permit portal, and strengthened GraphQL/.NET APIs with Postman testing. I used Figma on one project there, and I've written a lot of React unit tests with Jest and Vite. Critable is a personal passion project I started an LLC from. It has no current income. I'm building it with Next.js and Supabase. I use Cursor, GitHub Copilot, and coding agents every day, and I still read the diff before it ships. I haven't shipped AWS AppSync, DynamoDB, Snowflake, or Terraform in production; I'd learn them if that's what the team uses.",
+      "I'm authorized to work in the United States without sponsorship, and I'm set up for fully remote US work.",
+      "Thank you for reading. I'm excited to contribute to Amplify and help teachers act on how a child is reading."
+    ]
+  }
+}

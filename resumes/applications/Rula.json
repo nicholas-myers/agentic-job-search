@@ -1,0 +1,32 @@
+{
+  "slug": "Rula",
+  "company": "Rula",
+  "role": "Software Engineer 2 - RCM (Remote)",
+  "tagline": "Software Engineer · React, TypeScript, Node.js, APIs · Remote (US)",
+  "summary": "Full-stack software engineer who builds reliable platforms, APIs, and internal tools for operational workflows—payments-adjacent integrations, data models, and the UIs people use to run them. Five years shipping React, Angular, Node.js/TypeScript, and .NET systems with REST, GraphQL, and SQL-backed models at Resource Data. Strong collaborator with product and operations stakeholders, focused on reliability, testable APIs, and sustainable delivery.",
+  "skills": [
+    "Languages & Frameworks: TypeScript, JavaScript, React, Redux, Node.js, HTML/CSS, Angular, C#, .NET / .NET Core (MVC), Node Express, Vite",
+    "Data & APIs: REST APIs, GraphQL, SQL Server, Postgres, MySQL, JSON, Postman, data modeling & migrations, ETL, Boomi",
+    "Practices: Git/GitHub, Agile/Scrum, API testing, Visual Studio | VS Code, Cursor, Docker, Google Cloud Platform (GCP), Figma, Jest",
+    "Additional Experience: Python, Java (Spring Boot), Storybook, Firebase, component libraries"
+  ],
+  "rdiBullets": [
+    "Improved reliability of e-commerce integrations by enhancing GraphQL and .NET APIs with structured Postman testing",
+    "Led student information system migrations, including PowerSchool transitions and Edgenuity integrations using Node.js/TypeScript and .NET",
+    "Developed full-stack features for public-sector platforms, improving form workflows, data visibility, and map-based user experiences",
+    "Built Angular front-end and .NET backend components for Alaska Housing Finance Corporation planning applications",
+    "Designed and delivered configurable ordering and document-generation systems for manufacturing clients (React, TypeScript, Storybook)",
+    "Used Figma on one client project",
+    "Wrote unit tests for React with Jest and Vite"
+  ],
+  "cover": {
+    "locationLine": "Camas, WA · Remote (US)",
+    "toLine": "Hiring Team @ Rula — Remote (US)",
+    "paragraphs": [
+      "I'm excited for the opportunity to work at Rula and contribute to the RCM team. I live in Camas, WA, and US remote work is a fit. I'd be building platforms, services, and internal tools for payments, claims, and operational workflows.",
+      "At Resource Data I spent five years on APIs and data models that had to stay correct. I improved GraphQL and .NET integrations with Postman testing, led Node.js/TypeScript and .NET migrations, and shipped React/TypeScript and Angular front ends for form-heavy workflows. I used Figma on one project there, and I've written a lot of React unit tests with Jest and Vite. Critable is a personal passion project I started an LLC from. It has no current income. I'm building it with Next.js and Supabase. I use Cursor, GitHub Copilot, and coding agents every day, and I still read the diff before it ships. I haven't shipped Kafka or AWS as production hosting; I'd learn them.",
+      "I'm authorized to work in the United States without sponsorship, and I'm set up for US remote work.",
+      "Thank you for reading. I'm excited to contribute to Rula and help make claims and payments more reliable."
+    ]
+  }
+}

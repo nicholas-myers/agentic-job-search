@@ -1,0 +1,32 @@
+{
+  "slug": "Vituity",
+  "company": "Vituity",
+  "role": "Software Engineer I - Remote - Nationwide",
+  "tagline": "Software Engineer · C#, .NET, SQL Server, JavaScript · Remote",
+  "summary": "Software engineer who delivers C#/.NET backends, SQL Server data access, REST APIs, and JavaScript/HTML/CSS UIs through the full development lifecycle. Five years at Resource Data shipping Angular and .NET components, GraphQL and REST services, and SQL-backed features in Agile/Scrum teams, with structured testing and code review. Uses Cursor, GitHub Copilot, and agentic development while owning correctness of what ships.",
+  "skills": [
+    "Languages & Frameworks: C#, .NET (6, 8, 10) / .NET Core (MVC), JavaScript, TypeScript, HTML/CSS, Angular, React, Python, Java (Spring Boot), Vite",
+    "Data & APIs: SQL Server, REST APIs, GraphQL, JSON, Postman, Postgres, MySQL, data modeling & migrations, ETL",
+    "Practices: Git/GitHub, Agile/Scrum, Visual Studio | VS Code, Cursor, GitHub Copilot, agentic development, Docker, Jest",
+    "Additional Experience: Node.js, Redux, Firebase, Google Cloud Platform (GCP), Boomi, Storybook"
+  ],
+  "rdiBullets": [
+    "Built Angular front-end and .NET backend components for Alaska Housing Finance Corporation planning applications",
+    "Improved reliability of e-commerce integrations by enhancing GraphQL and .NET APIs with structured Postman testing",
+    "Developed full-stack features for public-sector platforms, improving form workflows, data visibility, and map-based user experiences",
+    "Led student information system migrations, including PowerSchool transitions and Edgenuity integrations using Node.js/TypeScript and .NET",
+    "Modernized reporting and upgraded application dependencies for the Washington Department of Natural Resources burn permit portal (React, Redux, .NET)",
+    "Mentored and onboarded new developers onto the team",
+    "Wrote unit tests for React with Jest and Vite"
+  ],
+  "cover": {
+    "locationLine": "Camas, WA · Remote (US)",
+    "toLine": "Hiring Team @ Vituity — Remote (US)",
+    "paragraphs": [
+      "I'm excited for the opportunity to work at Vituity and contribute to the application stack. I live in Camas, WA, and nationwide remote work is a fit. I'd be writing maintainable C# and SQL, shipping REST-backed UIs, and staying with a feature through tests and production support.",
+      "At Resource Data I spent five years on .NET and C# services, SQL Server, and Angular/React front ends. I built Angular and .NET components for Alaska Housing, strengthened GraphQL and .NET APIs with Postman testing, and shipped form-heavy public-sector features. I used Figma on one project there, and I've written a lot of React unit tests with Jest and Vite. Critable is a personal passion project I started an LLC from. It has no current income. I'm building it with Next.js and Supabase. I use Cursor, GitHub Copilot, and coding agents every day, and I still read the diff before it ships. I haven't used Microsoft Azure, PowerShell, or SRE/KPI tooling in production; I'd learn them.",
+      "I'm authorized to work in the United States without sponsorship, and I'm available for nationwide remote work.",
+      "Thank you for reading. I'm excited to contribute to Vituity and help keep the application stack well-structured in C# and SQL."
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "slug": "Voltus",
+  "company": "Voltus",
+  "role": "Software Engineer",
+  "tagline": "Software Engineer · Python, TypeScript, React, Postgres · Remote",
+  "summary": "Software engineer who ships APIs, data-backed services, and customer-facing interfaces, with a bias toward clean, testable code and production ownership. Experience across Python, TypeScript, React, Node.js, and Postgres, plus GCP and Docker. Comfortable translating stakeholder requirements into working software and growing into new tools on a remote team.",
+  "skills": [
+    "Languages & Frameworks: Python, TypeScript, JavaScript, React, Node.js, HTML/CSS, C#, .NET / .NET Core (MVC), Java (Spring Boot), Vite",
+    "Data & APIs: Postgres, SQL Server, MySQL, REST APIs, GraphQL, JSON, Postman, Node Express, data modeling & migrations, ETL",
+    "Cloud & delivery: Docker, Google Cloud Platform (GCP), Firebase, Git/GitHub, Agile/Scrum, Visual Studio | VS Code, Cursor, Figma, Jest",
+    "Additional Experience: Redux, Angular, Storybook, Boomi; AI-assisted development (GitHub Copilot, Cursor)"
+  ],
+  "rdiBullets": [
+    "Led student information system migrations, including PowerSchool transitions and Edgenuity integrations using Node.js/TypeScript and .NET",
+    "Improved reliability of e-commerce integrations by enhancing GraphQL and .NET APIs with structured Postman testing",
+    "Developed full-stack features for public-sector platforms, improving form workflows, data visibility, and map-based user experiences",
+    "Designed and delivered configurable ordering and document-generation systems for manufacturing clients (React, TypeScript, Storybook)",
+    "Modernized reporting and upgraded application dependencies for the Washington Department of Natural Resources burn permit portal (React, Redux, .NET)",
+    "Used Figma on one client project",
+    "Wrote unit tests for React with Jest and Vite"
+  ],
+  "cover": {
+    "locationLine": "Camas, WA · Remote (US)",
+    "toLine": "Hiring Team @ Voltus — Remote",
+    "paragraphs": [
+      "I'm excited for the opportunity to work at Voltus and contribute to Integrations. I live in Camas, WA, and fully remote work is a fit. I'd be building APIs, data pipelines, and customer interfaces, and I'd learn the parts of the stack I haven't shipped yet.",
+      "At Resource Data I spent five years building and testing production integrations. I led Node.js/TypeScript and .NET migrations, GraphQL/.NET APIs with Postman suites, and Boomi/ETL pipelines. Critable is a personal passion project I started an LLC from. It has no current income. I'm building it with Next.js and Supabase. I use Cursor, GitHub Copilot, and coding agents every day, and I still read the diff before it ships. I haven't shipped AWS as production hosting; I'd learn it.",
+      "I'm authorized to work in the United States without sponsorship, and I'm comfortable on a fully remote team.",
+      "Thank you for reading. I'm excited to contribute to Voltus and help connect distributed energy resources to the markets that use them."
+    ]
+  }
+}

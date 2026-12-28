@@ -1,0 +1,32 @@
+{
+  "slug": "Figma",
+  "company": "Figma",
+  "role": "Software Engineer - Full Stack",
+  "tagline": "Full-Stack Software Engineer · React, TypeScript, Node.js · Remote",
+  "summary": "Full-stack engineer who ships production web applications end-to-end—React and TypeScript interfaces, Node.js and .NET APIs, and Postgres/SQL-backed data. Five years owning features from requirements through launch at Resource Data, plus founding Critable and delivering a freelance SaaS product. Product-minded collaborator who uses AI-assisted tools (Cursor, GitHub Copilot) while keeping review and reliability standards high.",
+  "skills": [
+    "Languages & Frameworks: TypeScript, JavaScript, React, Redux, Node.js, Python, HTML/CSS, C#, .NET / .NET Core (MVC), Angular, Vite",
+    "Data & APIs: PostgreSQL, SQL Server, MySQL, REST APIs, GraphQL, JSON, Postman, data modeling & migrations, Node Express",
+    "Practices: Git/GitHub, Agile/Scrum, Storybook, component libraries, Cursor, GitHub Copilot, agentic development, mentoring, Figma, Jest",
+    "Platforms: Google Cloud Platform (GCP), Firebase, Docker, Visual Studio | VS Code, Esri Maps JS"
+  ],
+  "rdiBullets": [
+    "Designed and delivered configurable ordering and document-generation systems for manufacturing clients (React, TypeScript, Storybook)",
+    "Developed full-stack features for public-sector platforms, improving form workflows, data visibility, and map-based user experiences",
+    "Designed and implemented a reusable component library aligned with client UI/UX requirements",
+    "Improved reliability of e-commerce integrations by enhancing GraphQL and .NET APIs with structured Postman testing",
+    "Led student information system migrations, including PowerSchool transitions and Edgenuity integrations using Node.js/TypeScript and .NET",
+    "Used Figma on one client project",
+    "Wrote unit tests for React with Jest and Vite"
+  ],
+  "cover": {
+    "locationLine": "Camas, WA · Remote (US)",
+    "toLine": "Hiring Team @ Figma — Remote (US)",
+    "paragraphs": [
+      "I'm excited for the opportunity to work at Figma and contribute across the product and platform. I live in Camas, WA, and US-remote or hub-aligned work is a fit. I'd be building polished React/TypeScript experiences, reliable backends, and systems that stay maintainable as they scale.",
+      "At Resource Data I spent five years owning features from requirements through production. I built React/TypeScript ordering UI with Storybook, a reusable component library, public-sector forms, and Node.js/TypeScript plus .NET APIs. I used Figma on one project there, and I've written a lot of React unit tests with Jest and Vite. Critable is a personal passion project I started an LLC from. It has no current income. I'm building it with Next.js and Supabase. I use Cursor, GitHub Copilot, and coding agents every day, and I still read the diff before it ships. I haven't shipped production Ruby, Go, or C++/WebAssembly; I'd learn them if that's what the team uses.",
+      "I'm authorized to work in the United States without sponsorship, and I'm available for a US-remote or hub-aligned role.",
+      "Thank you for reading. I'm excited to contribute to Figma and help ship product and platform work teams actually use."
+    ]
+  }
+}

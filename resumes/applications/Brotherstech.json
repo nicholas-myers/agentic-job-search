@@ -1,0 +1,32 @@
+{
+  "slug": "Brotherstech",
+  "company": "BrothersTech",
+  "role": "Software Engineer",
+  "tagline": "Software Engineer · APIs, .NET, Node.js, React · Remote",
+  "summary": "Software engineer who designs, builds, and maintains production web applications and REST APIs across the full SDLC. Five years at Resource Data shipping .NET, Node.js/TypeScript, and React features, with SQL-backed data models, testing, and Agile delivery. Strong collaborator with product and QA who owns work from requirements through production support.",
+  "skills": [
+    "Languages & Frameworks: TypeScript, JavaScript, C#, .NET / .NET Core (MVC), Node.js, React, Java (Spring Boot), HTML/CSS, Python, Vite",
+    "Data & APIs: REST APIs, GraphQL, SQL Server, Postgres, MySQL, JSON, Postman, data modeling & migrations, Node Express",
+    "Practices: Git/GitHub, Agile/Scrum, Docker, Google Cloud Platform (GCP), Visual Studio | VS Code, Cursor, Figma, Jest",
+    "Additional Experience: Angular, Redux, Storybook, Firebase, Boomi, ETL; AI-assisted development (GitHub Copilot, Cursor)"
+  ],
+  "rdiBullets": [
+    "Developed full-stack features for public-sector platforms, improving form workflows, data visibility, and map-based user experiences",
+    "Improved reliability of e-commerce integrations by enhancing GraphQL and .NET APIs with structured Postman testing",
+    "Led student information system migrations, including PowerSchool transitions and Edgenuity integrations using Node.js/TypeScript and .NET",
+    "Built Angular front-end and .NET backend components for Alaska Housing Finance Corporation planning applications",
+    "Designed and delivered configurable ordering and document-generation systems for manufacturing clients (React, TypeScript, Storybook)",
+    "Used Figma on one client project",
+    "Wrote unit tests for React with Jest and Vite"
+  ],
+  "cover": {
+    "locationLine": "Camas, WA · Remote (US)",
+    "toLine": "Hiring Team @ BrothersTech — Remote (US)",
+    "paragraphs": [
+      "I'm excited for the opportunity to work at BrothersTech and contribute to the engineering team. I live in Camas, WA, and 100% remote US work is a fit. I'd be designing, developing, and maintaining scalable applications with REST APIs, testing, and remote delivery.",
+      "At Resource Data I spent five years building React/TypeScript and .NET features for public-sector and commercial clients. I shipped REST and GraphQL APIs with Postman-backed testing, and I owned Node.js/TypeScript plus .NET data migrations. I used Figma on one project there, and I've written a lot of React unit tests with Jest and Vite. Critable is a personal passion project I started an LLC from. It has no current income. I'm building it with Next.js and Supabase. I use Cursor, GitHub Copilot, and coding agents every day, and I still read the diff before it ships. I haven't treated Java as my primary production backend; it's additional experience on my resume.",
+      "I'm authorized to work in the United States without sponsorship, and I'm available for 100% remote US work.",
+      "Thank you for reading. I'm excited to contribute to BrothersTech and help ship maintainable applications with the team."
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "slug": "DutchVet",
+  "company": "Dutch Vet",
+  "role": "Software Engineer (Web Developer)",
+  "tagline": "Software Engineer · React, TypeScript, JavaScript, GraphQL · Remote",
+  "summary": "Full-stack web engineer who turns wireframes into production React and TypeScript applications, with CSS/Sass, GraphQL, and Git-based collaboration. Five years shipping end-to-end web apps—UI, APIs, and data—at Resource Data, plus a freelance SaaS product owned from design through deployment. Focused on performance, responsive UI, and integrating front ends with APIs.",
+  "skills": [
+    "Languages & Frameworks: TypeScript, JavaScript (ES6+), React, Redux, HTML/CSS, SASS/LESS, Bootstrap, Node.js, GraphQL, Vite",
+    "Full-stack: REST APIs, Node Express, .NET / .NET Core (MVC), C#, SQL Server, Postgres, MySQL, JSON, Postman",
+    "Delivery: Git/GitHub (branching, PRs), Agile/Scrum, Storybook, Visual Studio | VS Code, Cursor, Firebase, GCP, Figma, Jest",
+    "Additional Experience: Angular, jQuery, Java (Spring Boot), Python, Docker, component libraries"
+  ],
+  "rdiBullets": [
+    "Designed and delivered configurable ordering and document-generation systems for manufacturing clients (React, TypeScript, Storybook)",
+    "Designed and implemented a reusable component library aligned with client UI/UX requirements",
+    "Developed full-stack features for public-sector platforms, improving form workflows, data visibility, and map-based user experiences",
+    "Modernized reporting and upgraded application dependencies for the Washington Department of Natural Resources burn permit portal (React, Redux, .NET)",
+    "Improved reliability of e-commerce integrations by enhancing GraphQL and .NET APIs with structured Postman testing",
+    "Used Figma on one client project",
+    "Wrote unit tests for React with Jest and Vite"
+  ],
+  "cover": {
+    "locationLine": "Camas, WA · Remote (US)",
+    "toLine": "Hiring Team @ Dutch (Dutch Pet, Inc.) — Remote",
+    "paragraphs": [
+      "I'm excited for the opportunity to work at Dutch and contribute to the web applications pet owners use. I live in Camas, WA, and 100% telecommuting is a fit. I'd be taking wireframes to working interfaces and keeping data flowing through APIs.",
+      "At Resource Data I spent five years shipping React/TypeScript UI with Storybook, a reusable component library, and complex forms for public-sector users. I integrated GraphQL and .NET APIs with structured Postman testing. I used Figma on one project there, and I've written a lot of React unit tests with Jest and Vite. Critable is a personal passion project I started an LLC from. It has no current income. I'm building it with Next.js and Supabase. I use Cursor, GitHub Copilot, and coding agents every day, and I still read the diff before it ships. I haven't shipped React Native in production; my mobile-adjacent work is web-first React.",
+      "I'm authorized to work in the United States without sponsorship, and I'm set up for remote work.",
+      "Thank you for reading. I'm excited to contribute to Dutch and help support the web applications with React, TypeScript, and GraphQL."
+    ]
+  }
+}

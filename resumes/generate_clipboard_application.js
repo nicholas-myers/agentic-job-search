@@ -109,11 +109,11 @@ function buildResume() {
         children: [
           center("Nick Myers", { bold: true, size: 40 }),
           center(
-            "Software Engineer (Frontend) · React, TypeScript, Node.js · Portland, OR · Remote",
+            "Software Engineer (Frontend) · React, TypeScript, Node.js · Camas, WA · Remote",
             { size: 22 }
           ),
           center(
-            "https://www.linkedin.com/in/nmyersdev/",
+            "korefucius00@gmail.com · 360-831-3070 · https://www.linkedin.com/in/nmyersdev/",
             { size: 20 }
           ),
           body(
@@ -125,22 +125,25 @@ function buildResume() {
           ),
           sectionHeading("Technical skills"),
           body(
-            "Frontend: TypeScript, JavaScript, React, Redux, Redux-Saga, HTML/CSS, Storybook, Bootstrap, SASS/LESS, responsive UI, accessibility-minded forms."
+            "Frontend: TypeScript, JavaScript, React, Redux, Redux-Saga, HTML/CSS, Storybook, Figma, Vite, Bootstrap, SASS/LESS, responsive UI, accessibility-minded forms."
           ),
           body(
             "Backend & APIs: Node.js, .NET / .NET Core (MVC), GraphQL, REST, JSON; Postman-driven API testing and regression confidence."
           ),
           body(
-            "Delivery: Git/GitHub, Agile/Scrum, trunk-style iteration, Heroku deployment experience; eager to deepen NestJS and AWS (ECS/Terraform) patterns."
+            "Delivery: Git/GitHub, Jest, Agile/Scrum, trunk-style iteration, Heroku deployment experience; eager to deepen NestJS and AWS (ECS/Terraform) patterns."
           ),
           sectionHeading("Experience"),
           ...roleHeader(
             "Resource Data, Inc.",
-            "Senior Programmer/Analyst & Programmer/Analyst",
+            "Software Engineer",
             "May 2021 – January 2025 · Remote-friendly consulting · Custom web applications"
           ),
           bullet(
             "Built and maintained React/TypeScript experiences for manufacturing sales flows (IdeaRoom / American Steel)—configurable ordering, custom PDFs, and Storybook-documented components that reduced manual quoting friction."
+          ),
+          bullet(
+            "Used Figma on one client project and wrote unit tests for React with Jest and Vite."
           ),
           bullet(
             "Delivered public-sector web features (Washington DNR burn permitting; WSAC Career Launch)—complex forms, data tables, and map-driven workflows using React, Redux, and .NET APIs serving real end users under regulatory requirements."
@@ -194,32 +197,24 @@ function buildCoverLetter() {
         },
         children: [
           center("Nick Myers", { bold: true, size: 32 }),
-          center("Portland, OR · Remote", { size: 22 }),
+          center("Camas, WA · Remote", { size: 22 }),
           center(
             "https://www.linkedin.com/in/nmyersdev/",
             { size: 20 }
           ),
           body(today, { after: 200 }),
-          body("Hiring Team", { bold: true }),
-          body("Clipboard — Software Engineer, Frontend", { after: 200 }),
+          body("Hiring Team @ Clipboard Health — Remote (US)", { bold: true, after: 200 }),
           body(
-            "Clipboard’s mission—connecting healthcare professionals with workplaces that need them—is the kind of product work I want next: software that directly improves people’s livelihoods and the care their communities receive. " +
-              "I’m applying for the Frontend Software Engineer role because your stack (TypeScript, React, Node.js) and culture (remote-first, customer-centric, strong testing discipline) match how I’ve been shipping software for the past four years, and I’m motivated to grow with a profitable, high-impact YC team."
+            "I'm excited for the opportunity to work at Clipboard and contribute to the frontend. I live in Camas, WA, and remote work is a fit. I'd be building TypeScript, React, and Node.js features that healthcare professionals and workplaces actually use."
           ),
           body(
-            "At Resource Data I spent most of my time on user-facing web applications in React and TypeScript—translating real requirements into maintainable UI, partnering with stakeholders through delivery, and supporting production when users depended on the system. " +
-              "On IdeaRoom/American Steel I built configurable ordering flows and Storybook-backed components for a custom manufacturing sales experience. " +
-              "For Washington DNR and WSAC Career Launch I improved complex forms, data views, and map-driven workflows where clarity and reliability mattered to non-technical users. " +
-              "Across Bel/Cinch and Epic Charter School I paired frontend work with API testing and Node.js/TypeScript automation—habits that align with owning the full lifecycle, catching issues early, and keeping releases dependable."
+            "At Resource Data I spent five years on user-facing web applications in React and TypeScript. I built configurable ordering flows and Storybook-backed components for manufacturing sales, and I improved complex forms, data views, and map-driven workflows for Washington DNR and WSAC Career Launch. I used Figma on one project there, and I've written a lot of React unit tests with Jest and Vite. Critable is a personal passion project I started an LLC from. It has no current income. I'm building it with Next.js and Supabase. I use Cursor, GitHub Copilot, and coding agents every day, and I still read the diff before it ships. I haven't shipped NestJS or AWS deployment patterns (ECS/Terraform) in production; I'd learn them."
           ),
           body(
-            "What draws me to Clipboard specifically is the combination of pace and craft: trunk-based delivery, PR-driven interviews, and a “testing trophy” mindset are how strong teams scale without sacrificing user trust. " +
-              "I thrive in async, written communication and have worked effectively with distributed clients and engineers; I’m also honest about growth areas—I’m eager to deepen NestJS and AWS deployment patterns (ECS/Terraform) on a team that values learning. " +
-              "Customer focus is not new to me: earlier support and field roles taught me to listen first, and consulting taught me to tie every feature back to an outcome someone can feel."
+            "I'm authorized to work in the United States without sponsorship, and I'm set up for remote work."
           ),
           body(
-            "I would welcome the chance to contribute to features nurses and facilities use every day, and to learn from your engineering team through the PR review process. " +
-              "Thank you for your time and consideration—I’m happy to share more detail on any project above or walk through code samples."
+            "Thank you for reading. I'm excited to contribute to Clipboard and help build features nurses and facilities use every day."
           ),
           body("Sincerely,", { before: 160 }),
           body("Nick Myers", { bold: true }),
@@ -235,7 +230,7 @@ async function main() {
   const resumePath = path.join(RESUMES_DIR, "Nick_Myers_Resume_CB.docx");
   const coverPath = path.join(
     COVER_LETTERS_DIR,
-    "Nick Myers Cover Letter CB.docx"
+    "Nick_Myers_Cover_Letter_CB.docx"
   );
 
   const resumeBuf = await Packer.toBuffer(buildResume());

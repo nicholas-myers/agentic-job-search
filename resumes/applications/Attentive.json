@@ -1,0 +1,32 @@
+{
+  "slug": "Attentive",
+  "company": "Attentive",
+  "role": "Software Engineer II, Integrations",
+  "tagline": "Software Engineer · React, TypeScript, GraphQL, APIs · Remote",
+  "summary": "Frontend-leaning full-stack engineer who makes complex data workflows usable—React/TypeScript interfaces backed by APIs, GraphQL, and relational data. Five years at Resource Data shipping customer-facing web apps, GraphQL/.NET services, Storybook component work, and production integrations. Collaborates with product and design; uses AI-assisted tools with review discipline.",
+  "skills": [
+    "Languages & Frameworks: TypeScript, JavaScript, React, Redux, HTML/CSS, Node.js, C#, .NET / .NET Core (MVC), Java (Spring Boot), Vite",
+    "Data & APIs: GraphQL, REST APIs, MySQL, Postgres, SQL Server, JSON, Postman, data modeling & migrations, Node Express",
+    "Frontend & delivery: Storybook, Git/GitHub, Agile/Scrum, Visual Studio | VS Code, Cursor, Docker, Vite, Figma, Jest",
+    "Additional Experience: Angular, Python, Firebase, Google Cloud Platform (GCP), Boomi, ETL; AI-assisted development (GitHub Copilot, Cursor)"
+  ],
+  "rdiBullets": [
+    "Designed and implemented a reusable component library aligned with client UI/UX requirements",
+    "Designed and delivered configurable ordering and document-generation systems for manufacturing clients (React, TypeScript, Storybook)",
+    "Improved reliability of e-commerce integrations by enhancing GraphQL and .NET APIs with structured Postman testing",
+    "Developed full-stack features for public-sector platforms, improving form workflows, data visibility, and map-based user experiences",
+    "Mentored and onboarded new developers onto the team",
+    "Used Figma on one client project",
+    "Wrote unit tests for React with Jest and Vite"
+  ],
+  "cover": {
+    "locationLine": "Camas, WA · Remote (US)",
+    "toLine": "Hiring Team @ Attentive — Remote (US)",
+    "paragraphs": [
+      "I'm excited for the opportunity to work at Attentive and contribute to Integrations Experiences. I live in Camas, WA, and US remote work is a fit. I'd be building frontend-and-API product work: event observability, a marketplace, and onboarding that has to feel obvious to marketers.",
+      "At Resource Data I spent five years on React/TypeScript interfaces and Storybook-backed component libraries. I shipped GraphQL and .NET APIs with Postman testing for e-commerce integrations, and I delivered form-heavy workflows for real users. I used Figma on one project there, and I've written a lot of React unit tests with Jest and Vite. Critable is a personal passion project I started an LLC from. It has no current income. I'm building it with Next.js and Supabase. I use Cursor, GitHub Copilot, and coding agents every day, and I still read the diff before it ships. I haven't shipped Java/Kotlin microservices, DynamoDB, Kubernetes, or Playwright in production; I'd learn them if that's what the team uses.",
+      "I'm authorized to work in the United States without sponsorship, and I'm available for US remote work.",
+      "Thank you for reading. I'm excited to contribute to Attentive and help make integration experiences clear for the brands that use them."
+    ]
+  }
+}

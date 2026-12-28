@@ -1,0 +1,32 @@
+{
+  "slug": "Prometheum",
+  "company": "Prometheum",
+  "role": "Software Engineer",
+  "tagline": "Full-Stack Software Engineer · TypeScript, Node.js, React, SQL · Remote",
+  "summary": "Full-stack engineer who ships TypeScript/Node APIs and React UIs with SQL-backed data and Git/PR discipline. Five years at Resource Data delivering production features across Node.js/TypeScript, React, REST/GraphQL, and relational databases, including pairing-style review and AI-assisted coding with Cursor and GitHub Copilot. Curious about regulated systems where quality and traceability matter.",
+  "skills": [
+    "Languages & Frameworks: TypeScript, JavaScript, Node.js, React, Redux, HTML/CSS, C#, .NET / .NET Core (MVC), Node Express, Vite",
+    "Data & APIs: REST APIs, GraphQL, SQL Server, Postgres, MySQL, JSON, Postman, data modeling & migrations",
+    "Practices: Git/GitHub, Agile/Scrum, Docker, Google Cloud Platform (GCP), Visual Studio | VS Code, Cursor, Figma, Jest",
+    "Additional Experience: Python, Java (Spring Boot), Angular, Storybook, Firebase, Boomi; AI-assisted development (GitHub Copilot, Cursor)"
+  ],
+  "rdiBullets": [
+    "Developed full-stack features for public-sector platforms, improving form workflows, data visibility, and map-based user experiences",
+    "Improved reliability of e-commerce integrations by enhancing GraphQL and .NET APIs with structured Postman testing",
+    "Led student information system migrations, including PowerSchool transitions and Edgenuity integrations using Node.js/TypeScript and .NET",
+    "Modernized reporting and upgraded application dependencies for the Washington Department of Natural Resources burn permit portal (React, Redux, .NET)",
+    "Designed and delivered configurable ordering and document-generation systems for manufacturing clients (React, TypeScript, Storybook)",
+    "Used Figma on one client project",
+    "Wrote unit tests for React with Jest and Vite"
+  ],
+  "cover": {
+    "locationLine": "Camas, WA · Remote (US)",
+    "toLine": "Hiring Team @ Prometheum — Remote",
+    "paragraphs": [
+      "I'm excited for the opportunity to work at Prometheum and contribute to the full-stack product. I live in Camas, WA, and remote work is a fit. I'd be building TypeScript/Node and React with SQL, scrum, and reviewed AI coding tools. I've got five years of professional engineering, and I'd rather put that on the table than apply as a blank slate.",
+      "At Resource Data I spent five years shipping across the stack. I built React/TypeScript UIs, Node.js/TypeScript services, REST and GraphQL APIs, and SQL-backed models. I used Figma on one project there, and I've written a lot of React unit tests with Jest and Vite. Critable is a personal passion project I started an LLC from. It has no current income. I'm building it with Next.js and Supabase. I use Cursor, GitHub Copilot, and coding agents every day, and I still read the diff before it ships. I haven't shipped brokerage, blockchain, or AWS microservices; I'd learn them.",
+      "I'm authorized to work in the United States without sponsorship, and I can complete a background check.",
+      "Thank you for reading. I'm excited to contribute to Prometheum and help keep a regulated production system reliable."
+    ]
+  }
+}

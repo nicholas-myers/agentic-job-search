@@ -1,0 +1,32 @@
+{
+  "slug": "Quo",
+  "company": "Quo",
+  "role": "Junior Fullstack Engineer",
+  "tagline": "Full-Stack Software Engineer · React, TypeScript, Node.js, GraphQL · Camas, WA",
+  "summary": "Full-stack engineer who ships React and TypeScript interfaces, Node.js services, and SQL-backed APIs. Five years at Resource Data owning features end to end, including a Storybook component library, GraphQL and REST integrations, and Postgres data models, plus day-to-day use of Cursor and GitHub Copilot. Looking for remote product work small businesses actually open.",
+  "skills": [
+    "Front end: TypeScript, JavaScript, React, HTML/CSS, Storybook, Redux, Next.js, Angular, Vite, Figma",
+    "Back end: Node.js, Node Express, C#, .NET (6, 8, 10) / .NET Core (MVC)",
+    "Data & APIs: GraphQL, REST APIs, Postgres, SQL Server, MySQL, JSON, Postman, data modeling & migrations",
+    "Practices: Git/GitHub, Agile/Scrum, testing, code review, Docker, Cursor, GitHub Copilot, Visual Studio | VS Code, Figma, Jest"
+  ],
+  "rdiBullets": [
+    "Designed and delivered configurable ordering and document-generation systems for manufacturing clients (React, TypeScript, Storybook)",
+    "Designed and implemented a reusable component library aligned with client UI/UX requirements",
+    "Improved reliability of e-commerce integrations by enhancing GraphQL and .NET APIs with structured Postman testing",
+    "Developed full-stack features for public-sector platforms, improving form workflows, data visibility, and map-based user experiences",
+    "Led student information system migrations, including PowerSchool transitions and Edgenuity integrations using Node.js/TypeScript and .NET",
+    "Used Figma on one client project",
+    "Wrote unit tests for React with Jest and Vite"
+  ],
+  "cover": {
+    "locationLine": "Camas, WA",
+    "toLine": "Hiring Team @ Quo — Remote",
+    "paragraphs": [
+      "I'm excited for the opportunity to work at Quo and contribute to the product small businesses already use. I live in Camas, WA, and remote work is a fit. I'd want to grow into Gateway or Connect: signup, plans, billing, and the public API.",
+      "At Resource Data I spent five years shipping web apps end to end. I built React and TypeScript interfaces, a Storybook component library, and Node.js/TypeScript services next to REST and GraphQL APIs. I used Figma on one project there, and I've written a lot of React unit tests with Jest and Vite. Critable is a personal passion project I started an LLC from. It has no current income. I'm building it with Next.js and Supabase. I use Cursor, GitHub Copilot, and coding agents every day, and I still read the diff before it ships. I haven't shipped Relay, Vanilla Extract, React Aria, Vitest, RabbitMQ, Elasticsearch, or Redis; I'd learn them.",
+      "I'm authorized to work in the United States without sponsorship, and remote work is a fit.",
+      "Thank you for reading. I'm excited to contribute to Quo and help small businesses sign up, pay, and connect the tools they already run."
+    ]
+  }
+}

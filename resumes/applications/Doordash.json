@@ -1,0 +1,32 @@
+{
+  "slug": "Doordash",
+  "company": "DoorDash",
+  "role": "Front-End Web Developer, B2B, Marketing Technology",
+  "tagline": "Front-End Engineer · React, TypeScript, HTML/CSS · Remote",
+  "summary": "Front-end engineer who builds performant, maintainable React and TypeScript web experiences and partners with non-engineering stakeholders on requirements. Five years shipping Storybook-backed components, complex forms, and responsive UI at Resource Data, including enterprise CMS work in dotCMS. Uses Cursor and GitHub Copilot in the daily workflow while holding the line on code quality and review.",
+  "skills": [
+    "Languages & Frameworks: TypeScript, JavaScript (ES6+), React, Redux, HTML/CSS, SASS/LESS, Bootstrap, Angular, Storybook, Vite",
+    "Web & CMS: responsive UI, component libraries, forms and validation, dotCMS, Git/GitHub, Agile/Scrum",
+    "APIs: REST APIs, GraphQL, JSON, Postman, Node.js",
+    "AI & tools: Cursor, GitHub Copilot, agentic development, Visual Studio | VS Code, Figma, Jest"
+  ],
+  "rdiBullets": [
+    "Designed and implemented a reusable component library aligned with client UI/UX requirements",
+    "Designed and delivered configurable ordering and document-generation systems for manufacturing clients (React, TypeScript, Storybook)",
+    "Developed full-stack features for public-sector platforms, improving form workflows, data visibility, and map-based user experiences",
+    "Modernized reporting and upgraded application dependencies for the Washington Department of Natural Resources burn permit portal (React, Redux, .NET)",
+    "Improved reliability of e-commerce integrations by enhancing GraphQL and .NET APIs with structured Postman testing",
+    "Used Figma on one client project",
+    "Wrote unit tests for React with Jest and Vite"
+  ],
+  "cover": {
+    "locationLine": "Camas, WA · Remote (US)",
+    "toLine": "Hiring Team @ DoorDash — Remote (US)",
+    "paragraphs": [
+      "I'm excited for the opportunity to work at DoorDash and contribute to B2B Marketing Technology. I live in Camas, WA, and this remote US role is a fit. I'd be building React/TypeScript sites, component-driven UI, and forms with Marketing and Design.",
+      "At Resource Data I spent five years on front-end production work. I built Storybook-documented React/TypeScript components and configurable ordering flows, improved complex forms, and extended dotCMS so authors could ship content more reliably. I used Figma on one project there, and I've written a lot of React unit tests with Jest and Vite. Critable is a personal passion project I started an LLC from. It has no current income. I'm building it with Next.js and Supabase. I use Cursor, GitHub Copilot, and coding agents every day, and I still read the diff before it ships. I haven't shipped Contentful or Vercel in production; I'd learn them if that's what the team uses.",
+      "I'm authorized to work in the United States without sponsorship, and I'm available for this remote US role.",
+      "Thank you for reading. I'm excited to contribute to DoorDash and help the B2B marketing sites stay fast and maintainable."
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "slug": "Kaiser",
+  "company": "Kaiser Permanente",
+  "role": "Registration Representative (On-Call)",
+  "resumeStyle": "operations",
+  "includeFreelance": false,
+  "tagline": "Customer Service & Operations · Camas, WA",
+  "summary": "Customer service and operations professional who has worked high-volume phone support, in-person service, and multi-system computer work. Comfortable switching tasks, taking accurate information, and explaining next steps under time pressure. Lives in Camas, WA and can cover Vancouver and west-metro Kaiser sites for on-call shifts.",
+  "skills": [
+    "Customer service: high-volume phone support (Xerox / Verizon; HP devices and Xbox); in-person service; clear verbal and written communication",
+    "Operations: Assistant Manager at Burger King — operational excellence, speed of service, and improving operations across 4 stores",
+    "Systems: years of accurate data entry and navigation of multiple Windows and enterprise applications; form workflows; document handling",
+    "Teamwork: mentoring and onboarding; training students through structured 1:1s; flexibility with changing priorities"
+  ],
+  "rdiBullets": [
+    "Mentored and onboarded new developers onto the team",
+    "Developed features for public-sector platforms, improving form workflows and data visibility for staff who were not engineers",
+    "Led student information system migrations, including PowerSchool transitions and Edgenuity integrations",
+    "Designed and delivered configurable ordering and document-generation systems for manufacturing clients",
+    "Extended enterprise CMS capabilities (dotCMS) to improve content authoring and delivery workflows"
+  ],
+  "critableBullets": [
+    "Developing a virtual tabletop platform (alpha) with ~20 active test users and ongoing feedback cycles",
+    "Owned product direction and day-to-day decisions end-to-end, iterating from user feedback"
+  ],
+  "cover": {
+    "locationLine": "Camas, WA",
+    "toLine": "Hiring Team @ Kaiser Permanente — Vancouver, WA (on-call)",
+    "paragraphs": [
+      "I'm excited for the opportunity to work at Kaiser Permanente and contribute to registration. I live in Camas, so Vancouver and the other west-metro sites are close. I can work variable on-call shifts. I'd be greeting people, taking accurate demographic and insurance information, and handling payments to policy.",
+      "I've done high-volume phone support at Xerox (Verizon) and as a Technical Support Specialist for HP devices and Xbox, plus Assistant Manager work at Burger King across four stores. For years after that I entered and checked data in multiple enterprise systems. I haven't done hospital registration or EPIC; I'm prepared to complete Kaiser's medical terminology course after hire.",
+      "I'm authorized to work in the United States without sponsorship, and I can work variable on-call shifts in the Vancouver area.",
+      "Thank you for reading. I'm excited to contribute to Kaiser Permanente and help with registration, cashier, and appointing work."
+    ]
+  }
+}

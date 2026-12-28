@@ -1,0 +1,32 @@
+{
+  "slug": "CastIronCoding",
+  "company": "Cast Iron Coding",
+  "role": "Frontend Developer for Universities, Arts & Nonprofits",
+  "tagline": "Frontend Developer · React, TypeScript, GraphQL, Next.js · Camas, WA",
+  "summary": "Frontend-leaning full-stack engineer who builds React and TypeScript interfaces, fetches and shapes data from GraphQL and REST APIs, and thinks about what belongs on the server versus in the browser. Five years delivering production web applications for public-sector, education, and nonprofit-adjacent clients at Resource Data—plus Next.js and Supabase on Critable. Used to client meetings, multi-project consulting delivery, and writing code teammates can maintain.",
+  "skills": [
+    "Languages & Frameworks: TypeScript, JavaScript, HTML/CSS, React, Next.js, Redux, Angular, Node.js, SASS/LESS, Bootstrap, jQuery, Vite",
+    "Data & APIs: GraphQL, REST APIs, JSON, Postman, SQL Server, Postgres, Supabase, data modeling & migrations",
+    "Practices: Git/GitHub, Agile/Scrum, Storybook, Visual Studio | VS Code, Cursor, Docker, Google Cloud Platform (GCP), Figma, Jest",
+    "Additional Experience: C#, .NET / .NET Core (MVC), Python, Java (Spring Boot), Firebase, dotCMS; AI-assisted development (GitHub Copilot, Cursor)"
+  ],
+  "rdiBullets": [
+    "Developed full-stack features for public-sector platforms, improving form workflows, data visibility, and map-based user experiences",
+    "Modernized reporting and upgraded application dependencies for the Washington Department of Natural Resources burn permit portal (React, Redux, .NET)",
+    "Built Angular front-end and .NET backend components for Alaska Housing Finance Corporation planning applications",
+    "Improved reliability of e-commerce integrations by enhancing GraphQL and .NET APIs with structured Postman testing",
+    "Designed and implemented a reusable component library aligned with client UI/UX requirements",
+    "Used Figma on one client project",
+    "Wrote unit tests for React with Jest and Vite"
+  ],
+  "cover": {
+    "locationLine": "Camas, WA · Portland metro (Wednesday in-office)",
+    "toLine": "Hiring Team @ Cast Iron Coding — Portland, OR (hybrid)",
+    "paragraphs": [
+      "I'm excited for the opportunity to work at Cast Iron Coding and contribute to frontend work for universities, arts groups, and nonprofits. I live in Camas, WA, and I can work from the Portland office on Wednesdays. I'd be building application structure, data fetching, and accessible HTML, CSS, and UI.",
+      "At Resource Data I spent five years shipping production web applications for public-sector and education clients. I modernized the Washington DNR burn-permit portal in React and Redux, built a reusable component library, and extended dotCMS for authoring and delivery. I used Figma on one project there, and I've written a lot of React unit tests with Jest and Vite. Critable is a personal passion project I started an LLC from. It has no current income. I'm building it with Next.js and Supabase. I use Cursor, GitHub Copilot, and coding agents every day, and I still read the diff before it ships. I haven't shipped Astro, TanStack Start, Tailwind, or Craft/October/WordPress in production; I'd learn them.",
+      "I'm authorized to work in the United States without sponsorship, and I can work from the Portland office on Wednesdays.",
+      "Thank you for reading. I'm excited to contribute to Cast Iron Coding and help build durable interfaces for clients who spread knowledge."
+    ]
+  }
+}

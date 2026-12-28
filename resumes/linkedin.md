@@ -19,7 +19,7 @@ About section (impact-first — consulting background, actively seeking)
 
 I’m actively seeking full-stack software engineering roles—remote or hybrid—where I can help teams ship reliable web products, keep delivery predictable, and collaborate well across engineering and stakeholders.
 
-Most recently I was a Senior Programmer/Analyst at Resource Data, where I translated business needs into software people relied on: client-facing web applications and internal intranet improvements that made day-to-day work faster and less error-prone.
+Most recently I was a Software Engineer at Resource Data, where I translated business needs into software people relied on: client-facing web applications and internal intranet improvements that made day-to-day work faster and less error-prone.
 
 I shipped feature improvements and production fixes with a focus on stability and maintainability, partnered through business analysis and development, and mentored two developers on debugging and development practices. My stack centers on .NET Core MVC, C#, React, and SQL Server; I care about clear requirements, organized workflows, and codebases that stay understandable as they grow.
 

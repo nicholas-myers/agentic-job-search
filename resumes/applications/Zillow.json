@@ -1,0 +1,32 @@
+{
+  "slug": "Zillow",
+  "company": "Zillow",
+  "role": "Software Development Engineer - Fullstack",
+  "tagline": "Full-Stack Software Engineer · React, TypeScript, Node.js · Remote",
+  "summary": "Full-stack engineer who designs, builds, and supports React and TypeScript front ends with Node.js and .NET APIs through the full lifecycle—implementation, tests, review, and production fixes. Five years at Resource Data shipping web applications for public-sector and commercial clients, plus a Next.js and Supabase product in alpha. Uses Cursor, GitHub Copilot, and agentic development daily while owning correctness of what ships.",
+  "skills": [
+    "Languages & Frameworks: TypeScript, JavaScript, React, Next.js, Redux, Node.js, HTML/CSS, C#, .NET (6, 8, 10), Vite",
+    "Data & APIs: REST APIs, GraphQL, JSON, Postman, SQL Server, Postgres, Supabase, data modeling & migrations",
+    "Lifecycle: design, implementation, automated and Postman tests, code review, production support, Agile/Scrum, Jest, Figma",
+    "AI & tools: Cursor, GitHub Copilot, agentic development, Git/GitHub, Storybook, Docker, Figma, Jest"
+  ],
+  "rdiBullets": [
+    "Designed and delivered configurable ordering and document-generation systems for manufacturing clients (React, TypeScript, Storybook)",
+    "Developed full-stack features for public-sector platforms, improving form workflows, data visibility, and map-based user experiences",
+    "Designed and implemented a reusable component library aligned with client UI/UX requirements",
+    "Improved reliability of e-commerce integrations by enhancing GraphQL and .NET APIs with structured Postman testing",
+    "Modernized reporting and upgraded application dependencies for the Washington Department of Natural Resources burn permit portal (React, Redux, .NET)",
+    "Used Figma on one client project",
+    "Wrote unit tests for React with Jest and Vite"
+  ],
+  "cover": {
+    "locationLine": "Camas, WA · Remote (US)",
+    "toLine": "Hiring Team @ Zillow — Remote (US)",
+    "paragraphs": [
+      "I'm excited for the opportunity to work at Zillow and contribute to fullstack product work. I live in Camas, WA, and this remote US role is a fit. I'd be shipping React/TypeScript UI, server-side APIs, tests, and production support next to product and design.",
+      "At Resource Data I spent five years on end-to-end web work. I built Storybook-backed React/TypeScript components, form-heavy public-sector UIs, and GraphQL/.NET APIs with structured Postman testing. I used Figma on one project there, and I've written a lot of React unit tests with Jest and Vite. Critable is a personal passion project I started an LLC from. It has no current income. I'm building it with Next.js and Supabase. I use Cursor, GitHub Copilot, and coding agents every day, and I still read the diff before it ships. I haven't shipped LangChain, LlamaIndex, NLP, or computer-vision work in production; I'd learn those libraries.",
+      "I'm authorized to work in the United States without sponsorship, and I'm available for this remote US role.",
+      "Thank you for reading. I'm excited to contribute to Zillow and help customers and internal partners move faster with reliable full-stack work."
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "slug": "Lumanu",
+  "company": "Lumanu",
+  "role": "Junior Software Engineer",
+  "tagline": "Software Engineer · TypeScript, GraphQL, Postgres · Remote",
+  "summary": "Backend-leaning software engineer who ships TypeScript APIs, GraphQL contracts, and Postgres data models with tests and production care. Five years at Resource Data on Node.js/TypeScript services, GraphQL/.NET APIs, and SQL migrations, plus Next.js and Supabase on Critable. Collaborative pairing, careful code review, and a habit of treating money- and identity-adjacent data as something that has to be correct.",
+  "skills": [
+    "Languages & Frameworks: TypeScript, JavaScript, Node.js, Node Express, React, Next.js, C#, .NET / .NET Core (MVC), HTML/CSS, Vite",
+    "Data & APIs: GraphQL, REST APIs, Postgres, SQL Server, MySQL, JSON, Postman, data modeling & migrations, Supabase",
+    "Practices: Git/GitHub, Agile/Scrum, Docker, Google Cloud Platform (GCP), Visual Studio | VS Code, Cursor, Jest",
+    "Additional Experience: Python, Java (Spring Boot), Firebase, Boomi, ETL; AI-assisted development (GitHub Copilot, Cursor)"
+  ],
+  "rdiBullets": [
+    "Improved reliability of e-commerce integrations by enhancing GraphQL and .NET APIs with structured Postman testing",
+    "Led student information system migrations, including PowerSchool transitions and Edgenuity integrations using Node.js/TypeScript and .NET",
+    "Contributed to enterprise data integration initiatives using Boomi and ETL pipelines for a global marketing data platform",
+    "Developed full-stack features for public-sector platforms, improving form workflows, data visibility, and map-based user experiences",
+    "Built Angular front-end and .NET backend components for Alaska Housing Finance Corporation planning applications",
+    "Mentored and onboarded new developers onto the team",
+    "Wrote unit tests for React with Jest and Vite"
+  ],
+  "cover": {
+    "locationLine": "Camas, WA · Remote (US)",
+    "toLine": "Hiring Team @ Lumanu — Remote (US)",
+    "paragraphs": [
+      "I'm excited for the opportunity to work at Lumanu and contribute to payments for creators and vendors. I live in Camas, WA, and US remote work is a fit. I'd be building TypeScript services, GraphQL APIs, Postgres models, and integrations that move real money. I've got five years of professional engineering, and I'd rather be honest about that than sandbag the resume.",
+      "At Resource Data I spent five years on APIs and data that had to stay consistent. I strengthened GraphQL and .NET APIs with Postman testing, led Node.js/TypeScript and .NET migrations, and contributed to Boomi/ETL pipelines. Critable is a personal passion project I started an LLC from. It has no current income. I'm building it with Next.js and Supabase. I use Cursor, GitHub Copilot, and coding agents every day, and I still read the diff before it ships. I haven't shipped AWS Lambda, Hasura, or a payments rail in production; I'd learn them.",
+      "I'm authorized to work in the United States without sponsorship, and I'm available for US remote work.",
+      "Thank you for reading. I'm excited to contribute to Lumanu and help write code that pays people correctly."
+    ]
+  }
+}

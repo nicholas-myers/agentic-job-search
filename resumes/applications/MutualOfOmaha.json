@@ -1,0 +1,32 @@
+{
+  "slug": "MutualOfOmaha",
+  "company": "Mutual of Omaha",
+  "role": "Full Stack Engineer",
+  "tagline": "Full Stack Engineer · APIs, SQL, integrations · Remote",
+  "summary": "Full-stack engineer who translates business requirements into testable APIs, SQL-backed features, and system integrations. Five years at Resource Data delivering .NET and Node.js services, REST and GraphQL APIs, and data migrations—plus mentoring developers and driving code quality through review. Comfortable in Agile delivery, remote collaboration, and owning integration-heavy work where correctness matters.",
+  "skills": [
+    "Languages & Frameworks: C#, TypeScript, JavaScript, Java (Spring Boot), .NET / .NET Core (MVC), Node.js, React, HTML/CSS, Python, Vite",
+    "Data & APIs: SQL Server, REST APIs, GraphQL, Postgres, MySQL, JSON, Postman, Boomi, ETL, data modeling & migrations, Node Express",
+    "Practices: Git/GitHub, Agile/Scrum, API testing, Visual Studio | VS Code, Cursor, Docker, Google Cloud Platform (GCP), Jest",
+    "Additional Experience: Angular, Redux, Storybook, Firebase; AI-assisted development (GitHub Copilot, Cursor)"
+  ],
+  "rdiBullets": [
+    "Improved reliability of e-commerce integrations by enhancing GraphQL and .NET APIs with structured Postman testing",
+    "Led student information system migrations, including PowerSchool transitions and Edgenuity integrations using Node.js/TypeScript and .NET",
+    "Built Angular front-end and .NET backend components for Alaska Housing Finance Corporation planning applications",
+    "Developed full-stack features for public-sector platforms, improving form workflows, data visibility, and map-based user experiences",
+    "Mentored and onboarded new developers onto the team",
+    "Modernized reporting and upgraded application dependencies for the Washington Department of Natural Resources burn permit portal (React, Redux, .NET)",
+    "Wrote unit tests for React with Jest and Vite"
+  ],
+  "cover": {
+    "locationLine": "Camas, WA · Remote (US)",
+    "toLine": "Hiring Team @ Mutual of Omaha — Remote (US)",
+    "paragraphs": [
+      "I'm excited for the opportunity to work at Mutual of Omaha and contribute to Distribution Operations Compensation. I live in Camas, WA, and US remote work is a fit. I'd be building APIs, SQL, integrations, and tests for systems that have to stay correct as the business grows.",
+      "At Resource Data I spent five years turning shifting client requirements into production software. I built GraphQL and .NET APIs with Postman suites, Boomi and ETL pipelines, and Node.js/TypeScript plus .NET migrations. Critable is a personal passion project I started an LLC from. It has no current income. I'm building it with Next.js and Supabase. I use Cursor, GitHub Copilot, and coding agents every day, and I still read the diff before it ships. I haven't shipped MuleSoft, Vue.js, DB2, or Snowflake in production; I'd learn them.",
+      "I'm authorized to work in the United States without sponsorship, and I'm set up for US remote work with periodic in-person planning when the team needs it.",
+      "Thank you for reading. I'm excited to contribute to Mutual of Omaha and help keep compensation systems maintainable."
+    ]
+  }
+}

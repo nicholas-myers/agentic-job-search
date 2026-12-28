@@ -1,0 +1,32 @@
+{
+  "slug": "Cedar",
+  "company": "Cedar",
+  "role": "Mid Level Front End Engineer",
+  "tagline": "Front-End Engineer · React, TypeScript · Remote",
+  "summary": "Frontend-leaning engineer who builds production React and TypeScript web apps that turn dense requirements into screens people can trust. Five years shipping complex forms, data views, and component libraries at Resource Data, with a strong HTML/CSS and responsive-UI habit. Uses Cursor and GitHub Copilot to move faster, then verifies the result before it ships.",
+  "skills": [
+    "Languages & Frameworks: TypeScript, JavaScript, React, Redux, HTML/CSS, SASS/LESS, Bootstrap, Storybook, Vite",
+    "APIs & data: REST APIs, GraphQL, JSON, Postman, SQL Server, Postgres, Node.js",
+    "Practices: Git/GitHub, Agile/Scrum, accessible forms, component libraries, Cursor, GitHub Copilot, agentic development, Figma, Jest",
+    "Additional Experience: Angular, Node.js, .NET APIs, Firebase, GCP, Docker"
+  ],
+  "rdiBullets": [
+    "Designed and delivered configurable ordering and document-generation systems for manufacturing clients (React, TypeScript, Storybook)",
+    "Designed and implemented a reusable component library aligned with client UI/UX requirements",
+    "Developed full-stack features for public-sector platforms, improving form workflows, data visibility, and map-based user experiences",
+    "Modernized reporting and upgraded application dependencies for the Washington Department of Natural Resources burn permit portal (React, Redux, .NET)",
+    "Built Angular front-end and .NET backend components for Alaska Housing Finance Corporation planning applications",
+    "Used Figma on one client project",
+    "Wrote unit tests for React with Jest and Vite"
+  ],
+  "cover": {
+    "locationLine": "Camas, WA · Remote (US)",
+    "toLine": "Hiring Team @ Cedar — Remote",
+    "paragraphs": [
+      "I'm excited for the opportunity to work at Cedar and contribute to the consumer web app. I live in Camas, WA, and remote-first work is a fit. I'd be building React and TypeScript screens that make dense financial logic feel clear for families.",
+      "At Resource Data I spent five years on production React/TypeScript UI. I built configurable ordering flows, Storybook-backed components, and public-sector forms and tables where accuracy mattered to non-technical users. I used Figma on one project there, and I've written a lot of React unit tests with Jest and Vite. Critable is a personal passion project I started an LLC from. It has no current income. I'm building it with Next.js and Supabase. I use Cursor, GitHub Copilot, and coding agents every day, and I still read the diff before it ships.",
+      "I'm authorized to work in the United States without sponsorship, and I'm set up for remote-first work.",
+      "Thank you for reading. I'm excited to contribute to Cedar and help families trust the screens in front of them."
+    ]
+  }
+}

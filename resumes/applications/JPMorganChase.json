@@ -1,0 +1,36 @@
+{
+  "slug": "JPMorganChase",
+  "company": "JPMorgan Chase",
+  "role": "Associate Banker, Salmon Creek Branch (40 Hours)",
+  "resumeStyle": "operations",
+  "includeFreelance": false,
+  "tagline": "Customer Service · Branch Operations · Camas, WA",
+  "summary": "Customer service professional who puts people first, stays accurate under time pressure, and is comfortable teaching someone a tool they have not used before. Experience includes high-volume phone support, in-person operations, and years of computer-system work. Lives in Camas, WA and is available full time at the Salmon Creek branch.",
+  "skills": [
+    "Client service: high-volume phone support (Xerox / Verizon; HP devices and Xbox); in-person hospitality; clear, polite communication",
+    "Operations: Assistant Manager at Burger King — speed of service and improving operations across 4 stores; field service as a cable technician",
+    "Problem-solving: resolve issues with attention to detail; escalate when needed; follow a script or policy without sounding robotic",
+    "Technology: years of multi-system computer work; helping non-technical people complete tasks in software and self-service tools"
+  ],
+  "rdiBullets": [
+    "Mentored and onboarded new developers onto the team",
+    "Developed features for public-sector platforms, improving form workflows and data visibility for non-technical staff",
+    "Led student information system migrations, including PowerSchool transitions and Edgenuity integrations",
+    "Designed and delivered configurable ordering and document-generation systems for manufacturing clients",
+    "Extended enterprise CMS capabilities (dotCMS) so authors could complete everyday content tasks more reliably"
+  ],
+  "critableBullets": [
+    "Developing a virtual tabletop platform (alpha) with ~20 active test users and ongoing feedback cycles",
+    "Owned product direction and day-to-day decisions end-to-end, iterating from user feedback"
+  ],
+  "cover": {
+    "locationLine": "Camas, WA",
+    "toLine": "Hiring Team @ JPMorgan Chase — Vancouver, WA (on-site)",
+    "paragraphs": [
+      "I'm excited for the opportunity to work at Chase and contribute at the Salmon Creek branch. I live in Camas, so Salmon Creek is close. I can work 40 hours on-site in Vancouver. I'd be helping clients with hospitality, accurate account servicing, and Chase tools they already have.",
+      "I've done high-volume support at Xerox (Verizon) and for HP devices and Xbox, plus Assistant Manager work at Burger King across four stores. I'm used to listening first, following a process, and walking someone through a screen they haven't seen before. I haven't worked a bank branch or a vault/ATM cash device; I'd follow Chase policy and learn that work on the job.",
+      "I'm authorized to work in the United States without sponsorship, and I can work 40 hours on-site in Vancouver.",
+      "Thank you for reading. I'm excited to contribute to Chase and help clients leave Salmon Creek clearer than they arrived."
+    ]
+  }
+}

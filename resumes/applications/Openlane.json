@@ -1,0 +1,32 @@
+{
+  "slug": "Openlane",
+  "company": "OPENLANE",
+  "role": "Software Engineer",
+  "tagline": "Software Engineer · TypeScript, Angular, React, Node.js · Remote",
+  "summary": "Full-stack software engineer who writes TypeScript and JavaScript across Angular and React UIs and Node.js/.NET APIs, with a strong SQL and Git habit. Five years shipping production web apps at Resource Data—including Angular and .NET for Alaska Housing Finance Corporation and React/TypeScript component work for manufacturing clients. Uses GitHub Copilot and Cursor to move faster, then owns what lands in review.",
+  "skills": [
+    "Languages & Frameworks: TypeScript, JavaScript, Angular, React, Redux, HTML/CSS, Node.js, C#, .NET / .NET Core (MVC), Java (Spring Boot), Vite",
+    "Data & APIs: REST APIs, GraphQL, SQL Server, Postgres, MySQL, JSON, Postman, data modeling & migrations, Node Express",
+    "Tools & Practices: Git/GitHub, Visual Studio | VS Code, Agile/Scrum, Cursor, GitHub Copilot, Docker, Google Cloud Platform (GCP), Figma, Jest",
+    "Additional Experience: Python, Storybook, Bootstrap, SASS/LESS, Firebase, component libraries"
+  ],
+  "rdiBullets": [
+    "Built Angular front-end and .NET backend components for Alaska Housing Finance Corporation planning applications",
+    "Designed and delivered configurable ordering and document-generation systems for manufacturing clients (React, TypeScript, Storybook)",
+    "Improved reliability of e-commerce integrations by enhancing GraphQL and .NET APIs with structured Postman testing",
+    "Developed full-stack features for public-sector platforms, improving form workflows, data visibility, and map-based user experiences",
+    "Designed and implemented a reusable component library aligned with client UI/UX requirements",
+    "Used Figma on one client project",
+    "Wrote unit tests for React with Jest and Vite"
+  ],
+  "cover": {
+    "locationLine": "Camas, WA · Remote (US)",
+    "toLine": "Hiring Team @ OPENLANE — Remote (US)",
+    "paragraphs": [
+      "I'm excited for the opportunity to work at OPENLANE and contribute to the marketplace. I live in Camas, WA, and US remote work is a fit. I'd be shipping TypeScript on both sides of the API and keeping Angular UIs usable for customers.",
+      "At Resource Data I spent five years on full-stack production work. I built Angular front ends and .NET backends for Alaska Housing, shipped React/TypeScript ordering UI with Storybook, and strengthened GraphQL and .NET APIs with Postman testing. I used Figma on one project there, and I've written a lot of React unit tests with Jest and Vite. Critable is a personal passion project I started an LLC from. It has no current income. I'm building it with Next.js and Supabase. I use Cursor, GitHub Copilot, and coding agents every day, and I still read the diff before it ships. I haven't shipped AWS, Kubernetes, or serverless production hosting; I'd learn them.",
+      "I'm authorized to work in the United States without sponsorship, and I'm available for US remote work.",
+      "Thank you for reading. I'm excited to contribute to OPENLANE and help the Angular and TypeScript/Node surfaces stay usable."
+    ]
+  }
+}

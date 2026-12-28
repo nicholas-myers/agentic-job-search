@@ -1,0 +1,32 @@
+{
+  "slug": "Smartsheet",
+  "company": "Smartsheet",
+  "role": "Software Engineer I (Remote Eligible)",
+  "tagline": "Software Engineer · TypeScript, React, Java, APIs · Remote",
+  "summary": "Full-stack software engineer who ships production web applications, REST APIs, and data integrations, with a bias toward testable code and AI-assisted delivery. Five years owning features end-to-end at Resource Data—TypeScript, React, Node.js, .NET, and Java (Spring Boot)—plus Cursor and GitHub Copilot in daily workflow. Strong collaborator in Agile teams who can explain decisions in code review and grow into distributed-systems work.",
+  "skills": [
+    "Languages & Frameworks: TypeScript, JavaScript, Java (Spring Boot), React, Redux, HTML/CSS, Node.js, C#, .NET / .NET Core (MVC), Python, Vite",
+    "Data & APIs: REST APIs, GraphQL, SQL Server, Postgres, MySQL, JSON, Postman, data modeling & migrations, Node Express",
+    "Cloud & delivery: Docker, Google Cloud Platform (GCP), Firebase, Git/GitHub, Agile/Scrum, Visual Studio | VS Code, Cursor, Figma, Jest",
+    "Additional Experience: Angular, Storybook, Boomi, ETL; AI-assisted and agentic development (GitHub Copilot, Cursor)"
+  ],
+  "rdiBullets": [
+    "Developed full-stack features for public-sector platforms, improving form workflows, data visibility, and map-based user experiences",
+    "Improved reliability of e-commerce integrations by enhancing GraphQL and .NET APIs with structured Postman testing",
+    "Modernized reporting and upgraded application dependencies for the Washington Department of Natural Resources burn permit portal (React, Redux, .NET)",
+    "Led student information system migrations, including PowerSchool transitions and Edgenuity integrations using Node.js/TypeScript and .NET",
+    "Built Angular front-end and .NET backend components for Alaska Housing Finance Corporation planning applications",
+    "Used Figma on one client project",
+    "Wrote unit tests for React with Jest and Vite"
+  ],
+  "cover": {
+    "locationLine": "Camas, WA · Remote (US)",
+    "toLine": "Hiring Team @ Smartsheet — Remote (US)",
+    "paragraphs": [
+      "I'm excited for the opportunity to work at Smartsheet and contribute to the applications teams use. I live in Camas, WA, and this US-remote role is a fit. I'd be building full-stack services in TypeScript and React, REST APIs, and using AI with review.",
+      "At Resource Data I spent five years owning features from requirements through production. I built React/Redux and .NET reporting on the Washington DNR burn-permit portal, shipped full-stack public-sector workflows, and led Node.js/TypeScript and .NET migrations. I used Figma on one project there, and I've written a lot of React unit tests with Jest and Vite. Critable is a personal passion project I started an LLC from. It has no current income. I'm building it with Next.js and Supabase. I use Cursor, GitHub Copilot, and coding agents every day, and I still read the diff before it ships. I haven't shipped Kotlin, AWS, or Kubernetes in production; I'd learn them.",
+      "I'm authorized to work in the United States without sponsorship, and I'm available for this US-remote role.",
+      "Thank you for reading. I'm excited to contribute to Smartsheet and help build applications that stay reliable."
+    ]
+  }
+}

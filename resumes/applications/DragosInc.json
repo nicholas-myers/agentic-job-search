@@ -1,0 +1,32 @@
+{
+  "slug": "DragosInc",
+  "company": "Dragos, Inc.",
+  "role": "SDE - UIUX",
+  "tagline": "Software Engineer · React, TypeScript, design systems · Remote",
+  "summary": "Frontend-focused software engineer who turns ambiguous problems into clear React/TypeScript workflows, component libraries, and API-backed UI. Five years at Resource Data owning features from concept through delivery—Storybook, state-heavy forms, and collaboration with product and stakeholders. Uses AI-assisted tools with judgment; cares about maintainability and simplifying complexity for the people who use the software.",
+  "skills": [
+    "Languages & Frameworks: TypeScript, JavaScript, React, Redux, HTML/CSS, Node.js, C#, .NET / .NET Core (MVC), Angular, Vite",
+    "Frontend: Storybook, component libraries, responsive UI, Visual Studio | VS Code, Cursor, Vite, Figma",
+    "Data & APIs: REST APIs, GraphQL, JSON, Postman, SQL Server, Postgres, MySQL",
+    "Practices: Git/GitHub, Agile/Scrum, Docker, Google Cloud Platform (GCP); AI-assisted development (GitHub Copilot, Cursor), Figma, Jest"
+  ],
+  "rdiBullets": [
+    "Designed and implemented a reusable component library aligned with client UI/UX requirements",
+    "Designed and delivered configurable ordering and document-generation systems for manufacturing clients (React, TypeScript, Storybook)",
+    "Developed full-stack features for public-sector platforms, improving form workflows, data visibility, and map-based user experiences",
+    "Modernized reporting and upgraded application dependencies for the Washington Department of Natural Resources burn permit portal (React, Redux, .NET)",
+    "Built Angular front-end and .NET backend components for Alaska Housing Finance Corporation planning applications",
+    "Used Figma on one client project",
+    "Wrote unit tests for React with Jest and Vite"
+  ],
+  "cover": {
+    "locationLine": "Camas, WA · Remote (US)",
+    "toLine": "Hiring Team @ Dragos, Inc. — Remote (US)",
+    "paragraphs": [
+      "I'm excited for the opportunity to work at Dragos and contribute to the SDE UIUX work. I live in Camas, WA, and remote-first US work is a fit. I'd be building the React and TypeScript experiences security professionals use.",
+      "At Resource Data I spent five years owning features from concept through delivery. I designed a reusable component library, shipped Storybook-backed React/TypeScript ordering flows, and built form and map-driven workflows. I used Figma on one project there, and I've written a lot of React unit tests with Jest and Vite. Critable is a personal passion project I started an LLC from. It has no current income. I'm building it with Next.js and Supabase. I use Cursor, GitHub Copilot, and coding agents every day, and I still read the diff before it ships. I haven't worked in OT, ICS, or cybersecurity detection; I'd learn the defender workflow.",
+      "I'm authorized to work in the United States without sponsorship, and I'm available for this remote-first US role.",
+      "Thank you for reading. I'm excited to contribute to Dragos and help turn threat data into interfaces people can act on."
+    ]
+  }
+}

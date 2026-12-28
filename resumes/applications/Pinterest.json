@@ -1,0 +1,32 @@
+{
+  "slug": "Pinterest",
+  "company": "Pinterest",
+  "role": "Software Engineer II, Fullstack",
+  "tagline": "Full-Stack Software Engineer · React, JavaScript, APIs · Remote",
+  "summary": "Full-stack engineer who ships user-facing web features in React and JavaScript, backed by APIs and relational data, from idea through testable release. Five years at Resource Data delivering consumer- and business-facing UI, REST/GraphQL services, and production ownership, including Storybook component work and mentoring. Uses AI to accelerate drafting while remaining accountable for tests, review, and what ships.",
+  "skills": [
+    "Languages & Frameworks: JavaScript, TypeScript, React, Redux, HTML/CSS, Node.js, C#, .NET / .NET Core (MVC), Python, Java (Spring Boot), Vite",
+    "Data & APIs: REST APIs, GraphQL, SQL Server, Postgres, MySQL, JSON, Postman, data modeling & migrations, Node Express",
+    "Practices: Git/GitHub, Agile/Scrum, Storybook, Docker, Google Cloud Platform (GCP), Visual Studio | VS Code, Cursor, Figma, Jest",
+    "Additional Experience: Angular, Next.js, Firebase, Boomi; AI-assisted development (GitHub Copilot, Cursor)"
+  ],
+  "rdiBullets": [
+    "Developed full-stack features for public-sector platforms, improving form workflows, data visibility, and map-based user experiences",
+    "Designed and delivered configurable ordering and document-generation systems for manufacturing clients (React, TypeScript, Storybook)",
+    "Designed and implemented a reusable component library aligned with client UI/UX requirements",
+    "Modernized reporting and upgraded application dependencies for the Washington Department of Natural Resources burn permit portal (React, Redux, .NET)",
+    "Improved reliability of e-commerce integrations by enhancing GraphQL and .NET APIs with structured Postman testing",
+    "Used Figma on one client project",
+    "Wrote unit tests for React with Jest and Vite"
+  ],
+  "cover": {
+    "locationLine": "Camas, WA · Remote (US)",
+    "toLine": "Hiring Team @ Pinterest — Remote (US)",
+    "paragraphs": [
+      "I'm excited for the opportunity to work at Pinterest and contribute to fullstack product work. I live in Camas, WA, and I can be in office one to two times every six months. I'd be shipping React and JavaScript features end to end with product and design.",
+      "At Resource Data I spent five years delivering full-stack, user-facing features. I built React/TypeScript interfaces, Storybook component libraries, and REST/GraphQL APIs with Postman-backed confidence. I used Figma on one project there, and I've written a lot of React unit tests with Jest and Vite. Critable is a personal passion project I started an LLC from. It has no current income. I'm building it with Next.js and Supabase. I use Cursor, GitHub Copilot, and coding agents every day, and I still read the diff before it ships.",
+      "I'm authorized to work in the United States without sponsorship, and I can be in office one to two times every six months.",
+      "Thank you for reading. I'm excited to contribute to Pinterest and help ship features that stay reliable as they scale."
+    ]
+  }
+}

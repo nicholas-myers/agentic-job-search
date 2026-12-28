@@ -1,0 +1,32 @@
+{
+  "slug": "Solv",
+  "company": "Solv",
+  "role": "Full Stack Product Engineer, Web Platforms",
+  "tagline": "Full Stack Product Engineer · React, Python, Postgres · Remote",
+  "summary": "Full-stack product engineer who improves existing web platforms—performance, reliability, and the user experience—not only greenfield builds. Five years shipping React/TypeScript UIs, APIs, and SQL-backed features at Resource Data, plus Python as additional experience and Postgres-oriented data work. Comfortable turning incomplete requirements into practical changes, reviewing AI-assisted output, and owning work through production.",
+  "skills": [
+    "Languages & Frameworks: TypeScript, JavaScript, Python, React, Redux, HTML/CSS, Node.js, C#, .NET / .NET Core (MVC), Java (Spring Boot), Vite",
+    "Data & APIs: Postgres, SQL Server, MySQL, REST APIs, GraphQL, JSON, Postman, data modeling & migrations, Node Express",
+    "Practices: Git/GitHub, Agile/Scrum, Docker, Google Cloud Platform (GCP), Visual Studio | VS Code, Cursor, Storybook, Figma, Jest",
+    "Additional Experience: Angular, Next.js, Firebase, Boomi, ETL; AI-assisted development (GitHub Copilot, Cursor)"
+  ],
+  "rdiBullets": [
+    "Developed full-stack features for public-sector platforms, improving form workflows, data visibility, and map-based user experiences",
+    "Modernized reporting and upgraded application dependencies for the Washington Department of Natural Resources burn permit portal (React, Redux, .NET)",
+    "Designed and delivered configurable ordering and document-generation systems for manufacturing clients (React, TypeScript, Storybook)",
+    "Improved reliability of e-commerce integrations by enhancing GraphQL and .NET APIs with structured Postman testing",
+    "Led student information system migrations, including PowerSchool transitions and Edgenuity integrations using Node.js/TypeScript and .NET",
+    "Used Figma on one client project",
+    "Wrote unit tests for React with Jest and Vite"
+  ],
+  "cover": {
+    "locationLine": "Camas, WA · Remote (US)",
+    "toLine": "Hiring Team @ Solv — Remote (US)",
+    "paragraphs": [
+      "I'm excited for the opportunity to work at Solv and contribute to the web platforms. I live in Camas, WA, and US remote work is a fit. I'd be shipping enhancements and tests, improving performance, and turning customer needs into practical changes on an established product.",
+      "At Resource Data I spent five years maintaining and modernizing production applications. I upgraded the Washington DNR burn-permit portal, extended dotCMS authoring workflows, and shipped React/TypeScript interfaces and SQL-backed APIs. I used Figma on one project there, and I've written a lot of React unit tests with Jest and Vite. Critable is a personal passion project I started an LLC from. It has no current income. I'm building it with Next.js and Supabase. I use Cursor, GitHub Copilot, and coding agents every day, and I still read the diff before it ships. I haven't shipped Ruby on Rails in production; I'd learn it.",
+      "I'm authorized to work in the United States without sponsorship, and I'm available for US remote work.",
+      "Thank you for reading. I'm excited to contribute to Solv and help make care a little less painful to get."
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "slug": "TSMC",
+  "company": "TSMC",
+  "role": "Senior Software Engineer (Full Stack) — North America Software Center",
+  "tagline": "Full-Stack Software Engineer · React, Angular, Node.js, Python, Java · Camas, WA / Vancouver, WA",
+  "summary": "Full-stack engineer who designs, builds, and supports production web applications across the UI, APIs, and relational data. Five years at Resource Data shipping React and Angular front ends, Node.js/TypeScript and .NET services, REST and GraphQL APIs, and SQL-backed models for public-sector and manufacturing clients, plus additional experience in Python and Java (Spring Boot). Ready to work on-site in Vancouver, WA.",
+  "skills": [
+    "Front end: JavaScript, TypeScript, React, Angular, HTML/CSS, Redux, Next.js, Vite, Figma",
+    "Back end: Node.js, Python, Java (Spring Boot), C#, .NET (6, 8, 10) / .NET Core (MVC)",
+    "Data & APIs: REST APIs, GraphQL, SQL Server, Postgres, MySQL, JSON, Postman, data modeling & migrations",
+    "Practices: Git/GitHub, Agile/Scrum, testing, code review, Docker, Visual Studio | VS Code, Cursor, Figma, Jest"
+  ],
+  "rdiBullets": [
+    "Designed and delivered configurable ordering and document-generation systems for manufacturing clients (React, TypeScript, Storybook)",
+    "Developed full-stack features for public-sector platforms, improving form workflows, data visibility, and map-based user experiences",
+    "Improved reliability of e-commerce integrations by enhancing GraphQL and .NET APIs with structured Postman testing",
+    "Modernized reporting and upgraded application dependencies for the Washington Department of Natural Resources burn permit portal (React, Redux, .NET)",
+    "Led student information system migrations, including PowerSchool transitions and Edgenuity integrations using Node.js/TypeScript and .NET",
+    "Used Figma on one client project",
+    "Wrote unit tests for React with Jest and Vite"
+  ],
+  "cover": {
+    "locationLine": "Camas, WA",
+    "toLine": "Hiring Team @ TSMC — Vancouver, WA (on-site)",
+    "paragraphs": [
+      "I'm excited for the opportunity to work at TSMC and contribute to the full-stack tools behind the fab. I live in Camas, so the North America Software Center is a real commute. I can be on-site in Vancouver Monday through Friday. I'd be building software across the UI, APIs, and data that helps operations actually run.",
+      "At Resource Data I spent five years shipping web apps end to end. I built manufacturing order systems and public-sector portals in React and TypeScript, Angular and .NET planning tools for Alaska Housing, REST and GraphQL APIs with Postman tests, and data models in SQL Server, Postgres, and MySQL. I used Figma on one project there, and I've written a lot of React unit tests with Jest and Vite. Critable is a personal passion project I started an LLC from. It has no current income. I'm building it with Next.js and Supabase. I use Cursor, GitHub Copilot, and coding agents every day, and I still read the diff before it ships. I haven't shipped Vue, MongoDB, or DynamoDB in production; I'd learn them if that's what the team uses.",
+      "I'm authorized to work in the United States without sponsorship, and I can start on-site in Vancouver without moving.",
+      "Thank you for reading. I'm excited to contribute to TSMC and help build the full-stack tools that support fabrication work."
+    ]
+  }
+}
