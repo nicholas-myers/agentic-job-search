@@ -1,0 +1,35 @@
+---
+description: Resumes must score at least 90% ATS compliant, and as close to 100% as possible, for Workday, Taleo, iCIMS, Greenhouse, and Lever
+globs: resumes/**,.cursor/skills/apply-prospects/**
+alwaysApply: true
+---
+
+# Resume ATS compliance
+
+Every resume (base, general, tailored, DOCX, or PDF) must be **at least 90% ATS compliant** for **Workday, Taleo, iCIMS, Greenhouse, and Lever**. When analyzing compliance or formatting, push the score **as close to 100% as possible**. Do not ship or treat a resume as done below 90%.
+
+## Analysis
+
+- Score parseability and formatting against those five systems, not visual design.
+- Fix remaining issues until the result is as close to 100% as the facts and layout allow.
+- Report the score, the systems checked, and any leftover deductions.
+
+## Format (required)
+
+- Single-column, top-to-bottom reading order. No sidebars, two-column layouts, text boxes, or floating shapes.
+- Standard headings: Summary, Skills (or Technical skills), Experience, Education, Certifications.
+- Contact info in the document body: name, city, phone, email (`korefucius00@gmail.com`), LinkedIn (`https://www.linkedin.com/in/nmyersdev/`).
+- Real selectable text. Standard fonts (Calibri, Arial, Times New Roman). Simple bullets. Consistent dates (`May 2021 – May 2026`).
+- Keywords from the posting in Skills and Experience, using the posting’s wording when it matches real experience.
+- DOCX or text-based PDF. File name: `Nick_Myers_Resume_{Slug}.docx` or `.pdf`.
+
+## Format (avoid)
+
+- Tables used for layout, headers/footers for contact or job history, images, icons, photos, skill bars, or graphics.
+- Unusual section names, decorative fonts, or content that only exists in a header, footer, or sidebar.
+- Scanned or image-only PDFs.
+
+```text
+❌ Two-column PDF with skills in a sidebar and dates in a header
+✅ Single-column resume: Summary → Skills → Experience → Education → Certifications
+```

@@ -1,0 +1,20 @@
+---
+description: Avoid duplicate job applications and prospect entries
+globs: unemployment/**/*
+alwaysApply: false
+---
+
+# Job search — no duplicate companies
+
+Before adding a company to `unemployment/prospects.md` or recommending a job to apply to:
+
+1. Run `node unemployment/sync-applied-companies.js` if `applied-jobs-history.md` changed recently.
+2. Run `node unemployment/check-company.js "Company Name"` — must exit 0 (blocks applied + prospects).
+   Use `--applied-only` when applying from an existing prospect entry.
+3. Check `unemployment/applied-companies.txt` for the canonical applied employer list.
+
+Rules:
+
+- **One row per company in prospects.md** — multiple roles at the same employer go under one `## Company` section.
+- **Never recommend or add** a company that appears in `applied-companies.txt` (includes Not Hired, Interviewed, etc.).
+- **After applying:** add row to `applied-jobs-history.md`, run sync script, remove company from `prospects.md`.

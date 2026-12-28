@@ -1,0 +1,51 @@
+---
+description: Cover letters must follow the Trend frontend letter — Nick's voice, four-paragraph flow, and excitement to work and contribute
+globs: cover_letters/**,resumes/applications/**,resumes/generate_*.js,.cursor/skills/apply-prospects/**
+alwaysApply: true
+---
+
+# Cover letter voice
+
+Write like Nick talking to a hiring team. Model: `resumes/applications/TrendFrontend.json` and `cover_letters/Nick_Myers_Cover_Letter_TrendFrontend.docx`. Match that format and flow. If a sentence could sit on any engineer's letter, rewrite it.
+
+## Format and flow
+
+To line, same pattern as the Trend frontend letter:
+
+`Hiring Team @ Trend Capital Holdings, Inc. — Vancouver, WA (hybrid)`
+
+Use `Hiring Team @ [Company] — [Location] ([arrangement])`. One line. Drop the job title from the To line.
+
+Four short paragraphs, same order as the Trend frontend letter:
+
+1. Excitement, then place, then the work. Start with “I'm excited for the opportunity to work at [Company] and contribute to [the work].” Then commute, remote, or on-site. Then what he'd actually build.
+2. Evidence. Resource Data first, a few real projects, then Critable with the passion-project / LLC / no-income note, then Cursor / Copilot / coding agents and reading the diff. One or two honest gaps.
+3. Work authorization, plus the location or schedule that role needs.
+4. “Thank you for reading.” then “I'm excited to contribute to [Company]…” and one concrete hope.
+
+Operations and non-engineering letters keep the same four beats. Paragraph 2 uses the customer-service or driving facts that fit that job.
+
+## Do
+
+- Contractions (`I'm`, `I've`, `that's`).
+- Short paragraphs. Mix short and long sentences. Read it out loud.
+- First person. Facts only from the base resume.
+- Casual gaps: “I haven't used tRPC. I haven't done Core Web Vitals work; I'd learn how you measure that.”
+
+## Don't
+
+- “I am applying for [role] because [stack] is exactly / the center of…”
+- “I am excited to apply for [role] because…” as a template opener
+- “I do not claim / do not list X, Y, or Z as production stack”
+- “Thank you for your consideration. I would welcome a conversation…”
+- Mission em-dash sandwiches, “passionate,” “leverage,” “great fit,” “hit the ground running”
+- Keyword dumps, posting sentences copied back, or a gap list that reads like a checklist
+- Forced casual lines (“not a maybe,” “that's the seat I want”)
+- Mention scraping, bot walls, or that you tailored from a public posting
+
+```text
+❌ I want to work at Trend because TypeScript is the center of my stack. Thank you for reading. I'd like to help build the front end.
+
+✅ I'm excited for the opportunity to work at Trend and contribute to the front end. I live in Camas, so Vancouver is close.
+Thank you for reading. I'm excited to contribute to Trend and help build the front end people actually use.
+```

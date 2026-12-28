@@ -1,0 +1,19 @@
+---
+description: Whenever Critable is mentioned, note that it is a personal passion project, an LLC, and has no current income
+alwaysApply: true
+---
+
+# Critable
+
+Whenever Critable appears (resumes, cover letters, generators, specs, master docs, README, interview notes), say it is a personal passion project Nick started an LLC from, and that it has no current income.
+
+Keep the resume title `Full Stack Developer`. Do not call it a funded startup, a revenue business, or current employment income.
+
+```text
+❌ Currently builds a Next.js and Supabase product at Critable.
+❌ At Critable I'm building Next.js and Supabase, including the services behind the product.
+
+✅ Critable is a personal passion project I started an LLC from. It has no current income. I'm building it with Next.js and Supabase.
+```
+
+On a resume, put the note on the Critable role line or in the first Critable bullet, for example: `May 2026 – Present · Personal passion project / LLC · no current income`.
